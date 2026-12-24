@@ -14,7 +14,7 @@ Prior to Pega, Patrick spent 8 years at Arise Virtual Solutions, a work-at-home 
 
 ## What's New
 
-Patrick recently joined Call Center Power (CCP) as a Principal Product & Platform Architect. He joined CCP to deepen the firm's Amazon Connect practice and accelerate cloud contact center delivery for enterprise and public sector customers and by partnering with sales, delivery, and managed services teams across four areas:
+Patrick recently joined Call Center Power (CCP) as a Principal Product & Platform Architect / Amazon Connect Practice Lead. He joined CCP to deepen the firm's Amazon Connect practice and accelerate cloud contact center delivery for enterprise and public sector customers and by partnering with sales, delivery, and managed services teams across four areas:
 • Amazon Connect practice development — architecture, implementation, and platform strategy
 • Mentoring solutions architects across the delivery team
 • Pre-sales support — enterprise and public sector pursuits, solution design, and technical scoping

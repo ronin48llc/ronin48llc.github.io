@@ -8,7 +8,7 @@ permalink: /now
 
 _Updated May 2026_
 
-After spending over a decade as CTO and co-founder of CloudHesive, I'm now with Call Center Power (CCP) as a Principal Product & Platform Architect. I joined CCP to deepen the firm's Amazon Connect practice and accelerate cloud contact center delivery for enterprise and public sector customers and by partnering with sales, delivery, and managed services teams across four areas:
+After spending over a decade as CTO and co-founder of CloudHesive, I'm now with Call Center Power (CCP) as a Principal Product & Platform Architect / Amazon Connect Practice Lead. I joined CCP to deepen the firm's Amazon Connect practice and accelerate cloud contact center delivery for enterprise and public sector customers and by partnering with sales, delivery, and managed services teams across four areas:
 • Amazon Connect practice development — architecture, implementation, and platform strategy
 • Mentoring solutions architects across the delivery team
 • Pre-sales support — enterprise and public sector pursuits, solution design, and technical scoping
