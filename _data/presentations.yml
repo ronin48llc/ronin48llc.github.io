@@ -2,6 +2,24 @@
 # Hosted on cdn.ronin48.io with same directory structure as media-assets/
 # CDN base: https://cdn.ronin48.io
 
+- title: re:Invent re:Cap 2026 — Amazon Connect Edition
+  date: '2026-12-10'
+  description: 'A week-after recap of AWS re:Invent 2026 for Amazon Connect: the conference and Connect''s sessions by the numbers, Connect as four products and which pricing plan you''re on, IDC''s first agentic CCaaS MarketScape, the 30+ Connect Customer launches of November (predictive insights, Resolutions, chat with your data), and what to try before the new year. Presented to the Amazon Connect User Group (Americas, virtual).'
+  pdf: slides-pdf/re-invent-re-cap-2026-amazon-connect-edition.pdf
+  video: videos/re-invent-re-cap-2026-amazon-connect-edition.mp4
+  videoUrl: https://www.awsvirtualmeetups.com/#/events/evt_e08a23d4bcb0
+  tags:
+  - agentic-ai
+  - amazon-connect
+  - aws
+  - community
+  - contact-center
+  - customer-experience
+  - generative-ai
+  - omnichannel
+  - reinvent
+  - video
+  - webinar
 - title: Extensibility and Amazon Connect in 2026
   date: '2026-11-18'
   description: An architecture tour of twenty ways to extend Amazon Connect Customer across five layers — build and control plane, conversation, agentic core, surfaces and insight — from Lambda callouts and Lex to MCP tools, the new External Tool flow block, agentic CX designer and agent-to-agent (A2A) collaboration. Presented to the Amazon Connect User Group (Americas, virtual).
