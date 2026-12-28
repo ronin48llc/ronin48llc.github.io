@@ -28,14 +28,6 @@
     - community
   start: 2026-04
   url: https://www.us.mensa.org/
-- title: AWStronaut
-  category: Memberships
-  tags:
-    - aws
-    - community
-    - leadership
-  start: 2026-03
-  url: https://aws.amazon.com/developer/community/stars/
 - title: IEEE (Computer Society)
   category: Memberships
   tags:

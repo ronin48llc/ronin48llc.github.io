@@ -95,6 +95,7 @@
     - aws
     - security
     - cloud-migration
+    - modernization
     - webinar
     - authored
 - title: AWS Summit Atlanta 2022 — DEV301 Serverless Data and Analytics on AWS
@@ -119,7 +120,7 @@
     - authored
 - title: 'CloudHesive at ITExpo 2025: Major Enhancements to ConnectPathCX for Amazon Connect'
   url: https://www.cloudhesive.com/news/cpcx-itexpo-2025/
-  summary: Patrick Hannah presents ConnectPathCX enhancements for Amazon Connect at ITExpo 2025.
+  summary: CloudHesive's ITEXPO 2025 announcement of ConnectPath CX enhancements for Amazon Connect. Patrick spoke on the event's Understanding GenAI Models panel.
   date: '2025-02-11'
   tags:
     - cloudhesive
@@ -522,7 +523,7 @@
 - title: 'Amazon Connect & AI: Shaping the Future of Customer Interactions'
   url: https://cloud.marketing.cloudhesive.com/GenAIandCX
   summary: Presented on Amazon Connect and AI for customer experience.
-  date: '2023-10-12'
+  date: '2023-10-18'
   tags:
     - aws
     - contact-center
@@ -697,15 +698,6 @@
     - cloudhesive
     - funding
     - press
-- title: AWS Spotlight Series — Modernization and Security with AWS
-  url: https://carahsoft2.adobeconnect.com/p6x4wol9b4o8/
-  summary: Presented on modernization and security with AWS.
-  date: '2020-07-16'
-  tags:
-    - aws
-    - security
-    - modernization
-    - speaking
 - title: AWS Education Competency Partners Help with AI & ML
   url: https://pages.awscloud.com/other-ep-023.html
   summary: Interview on APN TV about AWS Education Competency and AI/ML.
@@ -816,15 +808,6 @@
     - reinvent
     - sql-server
     - database
-    - conference
-- title: 2018 Microservices Summit
-  url: https://www.southfloridatech.org/event/sfta-presents-services-and-microservices-summit/
-  summary: Presented at South Florida Technology Alliance Microservices Summit.
-  date: '2018-09-27'
-  tags:
-    - microservices
-    - architecture
-    - speaking
     - conference
 - title: Winning Governance Strategies for the Technology Disruptions of our Time
   url: http://isacasfl.org/publications/
@@ -1083,7 +1066,7 @@
     - partner-announcements
 - title: CloudHesive CTO to Present at ITExpo 2025 (Press Release)
   url: https://www.prweb.com/releases/cloudhesive-cto-to-present-at-itexpo-2025-announces-major-enhancements-to-connectpath-302373795.html/
-  summary: Press release announcing Patrick Hannah's ITExpo 2025 presentation on ConnectPathCX enhancements.
+  summary: Press release announcing that Patrick Hannah would lead ITEXPO 2025 discussions on the MSP M&A landscape and GenAI models, alongside ConnectPath CX enhancements.
   date: '2025-02-11'
   tags:
     - cloudhesive
