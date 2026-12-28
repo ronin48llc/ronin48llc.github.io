@@ -976,14 +976,6 @@
     - file-storage
     - fsx
     - blog
-- title: Amazon RDS | APN Blog Category
-  url: https://aws.amazon.com/blogs/apn/category/amazon-rds/
-  summary: APN blog category page aggregating all posts covering Amazon RDS database services.
-  tags:
-    - aws-partner-network
-    - database
-    - rds
-    - blog-category
 - title: Announcing the 2025 Geo and Global AWS Partners of the Year
   url: https://aws.amazon.com/blogs/apn/announcing-the-2025-geo-and-global-aws-partners-of-the-year/
   summary: Announces the 2025 geo and global AWS Partner Award winners.
@@ -1032,15 +1024,16 @@
     - media-streaming
     - conference
     - south-florida
-- title: 'AWS Partner: Trend Micro Incorporated'
-  url: https://partners.amazonaws.com/partners/001E000000Rl0yAIAR/
-  summary: Official AWS Partner Network profile page for Trend Micro.
+- title: CloudHesive's Comprehensive Security Approach with Trend Micro (AWS Partner Success)
+  url: https://aws.amazon.com/partners/success/cloudhesive-trend-micro/
+  summary: AWS Partner Success video on how CloudHesive uses Trend Micro Cloud Conformity and Vision One with Amazon GuardDuty for 24/7 security monitoring of customer workloads.
   tags:
-    - partner-profile
     - aws-partner-network
+    - cloudhesive
     - cybersecurity
-    - trend-micro
     - security
+    - trend-micro
+    - video
 - title: Amazon Inspector Partners
   url: https://aws.amazon.com/inspector/partners/
   summary: Directory of AWS partners offering security solutions around Amazon Inspector.
@@ -1065,15 +1058,6 @@
   url: http://www.devopsdigest.com/cloudbees-launches-new-devops-managed-services-program
   summary: News coverage of CloudBees' launch of a new DevOps managed services program.
   date: '2017-08-31'
-  tags:
-    - devops
-    - managed-services
-    - cloudbees
-    - msp
-    - news
-- title: CloudBees Launches New DevOps Managed Services Program — Sweetcode.io
-  url: https://sweetcode.io/cloudbees-launches-new-devops-managed-services-program/
-  summary: Secondary news coverage of CloudBees' DevOps managed services program launch.
   tags:
     - devops
     - managed-services
@@ -1163,16 +1147,6 @@
   url: https://aws.amazon.com/blogs/apn/congrats-to-our-2024-aws-ambassador-award-winners-and-meet-the-newest-aws-ambassadors/
   summary: Announces the 2024 AWS Ambassador Award winners and newest Ambassadors.
   date: '2024-11-07'
-  tags:
-    - aws-ambassador
-    - apn-recognition
-    - thought-leadership
-    - awards
-    - aws-partner-network
-- title: Congrats to Our 2025 AWS Ambassador Award Winners
-  url: https://aws.amazon.com/blogs/apn/congrats-to-our-2025-aws-ambassador-award-winners-and-meet-our-new-aws-ambassadors/
-  summary: Announces the 2025 AWS Ambassador Award winners and new Ambassadors.
-  date: '2025-09-29'
   tags:
     - aws-ambassador
     - apn-recognition
@@ -1332,13 +1306,6 @@
     - infrastructure-as-code
     - devops
     - blog
-- title: ON24 Webinar Event
-  url: https://event.on24.com/eventRegistration/console/EventConsoleApollo.jsp?eventid=1593397&sessionid=1
-  summary: Registration console for an ON24-hosted webinar event.
-  tags:
-    - webinar
-    - events
-    - on24
 - title: Optimize Your Contact Center Experience with Amazon Connect Ready Partners
   url: https://aws.amazon.com/blogs/apn/optimize-your-contact-center-experience-with-amazon-connect-ready-partners/
   summary: APN blog showcasing Amazon Connect Ready program partners.
@@ -1450,25 +1417,6 @@
     - south-florida
     - architecture
     - events
-- title: South Florida Tech Hub — Facebook Photo Album
-  url: https://www.facebook.com/media/set/?vanity=SouthFloridaTechHub&set=a.1756461174539544
-  summary: Facebook photo album from the South Florida Tech Hub community event.
-  tags:
-    - community-event
-    - social-media
-    - south-florida
-    - tech-hub
-    - cloudhesive
-- title: 'Transforming Student Communications: Dallas College Modernizes Its Call Center with AWS'
-  url: https://aws.amazon.com/blogs/publicsector/transforming-student-communications-how-dallas-college-modernized-its-call-center-with-aws/
-  summary: Case study on how Dallas College modernized its student communications call center.
-  date: '2024-12-19'
-  tags:
-    - case-study
-    - amazon-connect
-    - contact-center
-    - education
-    - public-sector
 - title: Why Next-Generation MSPs Need Next-Generation Monitoring
   url: https://aws.amazon.com/blogs/apn/why-next-generation-msps-need-next-generation-monitoring/
   summary: APN blog on why modern MSPs need advanced monitoring tools.
