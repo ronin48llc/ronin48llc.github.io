@@ -606,7 +606,7 @@
   - workspaces
 - title: Amazon Connect — Rethink Your Contact Center with CloudHesive
   date: '2023-05-19'
-  description: Presented to a public sector audience on Contact Center as a Service with Amazon Connect.
+  description: Presented at AWS Georgia Public Sector Innovation Day (Georgia Aquarium, Atlanta) on Contact Center as a Service with Amazon Connect.
   pdf: slides-pdf/amazonconnectrethinkyourcontactcenterwithcloudhesive-230519210635-b62f28d6.pdf
   tags:
   - active-directory
@@ -783,7 +783,7 @@
   - workspaces
 - title: Analytics at CloudHesive
   date: '2023-01-18'
-  description: Hosted and presented at community event in South Florida on AWS Analytics Services.
+  description: Hosted and presented at the South Florida Analytics User Group (Nova Southeastern University) on AWS Analytics Services.
   pdf: slides-pdf/analyticsatcloudhesive-230118234548-c8e1864d.pdf
   tags:
   - amazon-connect
@@ -941,7 +941,7 @@
   - video
 - title: Junior Achievement of South Florida — Video Message
   date: '2021-01-21'
-  description: Short recorded video for Junior Achievement of South Florida.
+  description: Short recorded video for Junior Achievement of South Florida, through South Florida Tech Hub.
   video: videos/IMG_6856.MOV
   tags:
   - aws
