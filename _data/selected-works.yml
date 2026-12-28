@@ -34,8 +34,7 @@
 - title: Amazon Connect AI — GenAI and the Future of Customer Experience (Oct 2023)
   url: https://www.slideshare.net/CloudHesive/amazon-connect-ai-shaping-the-future-of-customer-interactions-genai-and-the-future-of-customer-experience
   summary: Co-presented with AWS at an in-person event on Generative AI and Amazon Connect.
-  date: '2023-10-01'
-  datePrecision: month
+  date: '2023-10-18'
   tags:
     - cloudhesive
     - amazon-connect
@@ -1143,6 +1142,16 @@
     - gartner
     - managed-services
     - third-party-validation
+- title: Congrats to Our 2023 AWS Ambassador Award Winners
+  url: https://aws.amazon.com/blogs/apn/congrats-to-our-2023-aws-ambassador-award-winners-and-meet-the-newest-aws-ambassadors/
+  summary: 'Named #1 NAMER among the Top AWS Ambassadors of 2023, awarded at the fifth annual AWS Ambassador Global Summit in Seattle.'
+  date: '2023-10-20'
+  tags:
+    - aws-ambassador
+    - apn-recognition
+    - thought-leadership
+    - awards
+    - aws-partner-network
 - title: Congrats to Our 2024 AWS Ambassador Award Winners
   url: https://aws.amazon.com/blogs/apn/congrats-to-our-2024-aws-ambassador-award-winners-and-meet-the-newest-aws-ambassadors/
   summary: Announces the 2024 AWS Ambassador Award winners and newest Ambassadors.
