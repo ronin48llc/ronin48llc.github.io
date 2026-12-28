@@ -162,7 +162,12 @@ permalink: /selected-works
       </div>
       <div class="work-summary">{{ work.summary }}</div>
       {% if work.date %}
+        {% comment %} datePrecision: year when only the year is known {% endcomment %}
+        {% if work.datePrecision == "year" %}
+        <div class="work-date">{{ work.date | date: "%Y" }}</div>
+        {% else %}
         <div class="work-date">{{ work.date | date: "%B %Y" }}</div>
+        {% endif %}
       {% endif %}
       <div class="work-tags">
         {% for tag in work.tags %}

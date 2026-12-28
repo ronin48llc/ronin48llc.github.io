@@ -11,6 +11,7 @@
 - title: Accelerating CMMC Compliance with the Cloud — PreVeil Webinar
   url: https://www.preveil.com/resources/webinar-accelerating-cmmc-compliance-with-the-cloud/
   summary: Presented with AWS ISV Partner PreVeil on providing a secure research compute environment on AWS for a university.
+  date: '2023-06-21'
   tags:
     - aws
     - security
@@ -21,7 +22,8 @@
     - authored
 - title: Amazon Connect — Rethink Your Contact Center with CloudHesive
   url: https://www.slideshare.net/CloudHesive/amazon-connect-rethink-your-contact-center-with-cloudhesivepptx
-  summary: Presented to a public sector audience on the history and trends of Contact Center as a Service with Amazon Connect.
+  summary: Presented at AWS Georgia Public Sector Innovation Day (Georgia Aquarium, Atlanta) on the history and trends of Contact Center as a Service with Amazon Connect.
+  date: '2023-05-19'
   tags:
     - cloudhesive
     - amazon-connect
@@ -32,6 +34,8 @@
 - title: Amazon Connect AI — GenAI and the Future of Customer Experience (Oct 2023)
   url: https://www.slideshare.net/CloudHesive/amazon-connect-ai-shaping-the-future-of-customer-interactions-genai-and-the-future-of-customer-experience
   summary: Co-presented with AWS at an in-person event on Generative AI and Amazon Connect.
+  date: '2023-10-01'
+  datePrecision: month
   tags:
     - cloudhesive
     - amazon-connect
@@ -42,6 +46,7 @@
 - title: Amazon Connect AI — Shaping the Future of Customer Interactions (Nov 2023)
   url: https://www.slideshare.net/CloudHesive/amazon-connect-ai-shaping-the-future-of-customer-interactions-genai-and-the-future-of-customer-experience-2892
   summary: Presented on the application of Generative AI in the Contact Center space using AWS services.
+  date: '2023-11-09'
   tags:
     - cloudhesive
     - amazon-connect
@@ -51,7 +56,8 @@
     - authored
 - title: Analytics at CloudHesive
   url: https://www.slideshare.net/CloudHesive/analytics-at-cloudhesive
-  summary: Coordinated, hosted and presented at community event in South Florida focused on AWS Analytics Services.
+  summary: Coordinated, hosted and presented at the South Florida Analytics User Group (Nova Southeastern University) on AWS Analytics Services.
+  date: '2023-01-18'
   tags:
     - cloudhesive
     - aws
@@ -62,6 +68,7 @@
 - title: AWS in the Contact Center — Carahsoft Webinar
   url: https://vimeo.com/956496240/d211c00469?share=copy
   summary: Presented on AWS in the Contact Center with a co-presenter from AWS, covering Amazon Connect and AI/ML/GenAI services.
+  date: '2024-06-06'
   tags:
     - aws
     - amazon-connect
@@ -72,6 +79,7 @@
 - title: AWS SaaS Factory Studio NYC 2023 — Fireside Chat
   url: https://aws-saas-factory-studio-ny-2023.splashthat.com/
   summary: Participated in fireside chat with AWS and customer, plus presented on SaaS compliance and cost optimization.
+  date: '2023-07-27'
   tags:
     - aws
     - saas
@@ -82,15 +90,17 @@
 - title: AWS Spotlight Series — Modernization and Security with AWS
   url: https://carahsoft2.adobeconnect.com/p6x4wol9b4o8/?proto=true
   summary: Presented on modernization and security with AWS as part of the AWS Spotlight Series webinar.
+  date: '2020-07-16'
   tags:
     - aws
     - security
     - cloud-migration
     - webinar
     - authored
-- title: AWS Summit Atlanta 2022 — Presentation
-  url: https://aws.amazon.com/events/summits/atlanta/agenda/?amer-summit-card.q=dev301
-  summary: Presented at AWS Summit Atlanta 2022.
+- title: AWS Summit Atlanta 2022 — DEV301 Serverless Data and Analytics on AWS
+  url: https://cdn.ronin48.io/slides-pdf/dev301patrickserverlessdataandanalyticsonawsforoperations-sc-220520141540-5d0d444d.pdf
+  summary: Presented DEV301, Serverless Data and Analytics on AWS for Operations, at AWS Summit Atlanta 2022 (slides).
+  date: '2022-05-19'
   tags:
     - aws
     - events
@@ -99,6 +109,7 @@
 - title: CIS Benchmark Contributor — AWS End User Compute Services
   url: https://www.cisecurity.org/cis-benchmarks/
   summary: Contributor to CIS Benchmark for AWS End User Compute Services.
+  date: '2020-11-13'
   tags:
     - security
     - compliance
@@ -107,8 +118,9 @@
     - end-user-computing
     - authored
 - title: 'CloudHesive at ITExpo 2025: Major Enhancements to ConnectPathCX for Amazon Connect'
-  url: https://www.cloudhesive.com/news/cloudhesive-cto-to-present-at-itexpo-2025-announces-major-enhancements-to-connectpathcx/
+  url: https://www.cloudhesive.com/news/cpcx-itexpo-2025/
   summary: Patrick Hannah presents ConnectPathCX enhancements for Amazon Connect at ITExpo 2025.
+  date: '2025-02-11'
   tags:
     - cloudhesive
     - connectpath
@@ -120,6 +132,8 @@
 - title: CloudHesive to Host a Meet-Up with AWS User Group of Florida
   url: https://www.cloudhesive.com/blog-posts/cloudhesive-to-host-a-meet-up-in-association-with-amazon-web-services-user-group-of-florida/
   summary: Announcement of an AWS User Group meetup hosted by CloudHesive, featuring Patrick Hannah presenting on Amazon EC2.
+  date: '2016-09-01'
+  datePrecision: month
   tags:
     - cloudhesive
     - aws
@@ -130,6 +144,7 @@
 - title: CMMC Day — Accelerating Business and Research Through Automation and AI
   url: https://cmmcday.org/wp-content/uploads/2023/05/E02a-HannahP.pdf
   summary: Presented on Cloud, Security and AI/ML at CMMC Day industry conference in Washington, DC.
+  date: '2023-05-15'
   tags:
     - security
     - compliance
@@ -140,6 +155,7 @@
 - title: ConnectPath Introduction
   url: https://www.slideshare.net/CloudHesive/connectpath-introduction
   summary: Overview of Amazon Connect and the ConnectPath platform built on AWS Serverless Services.
+  date: '2023-03-31'
   tags:
     - cloudhesive
     - connectpath
@@ -149,6 +165,7 @@
 - title: Dallas College Modernizes Its Call Center with AWS
   url: https://aws.amazon.com/blogs/publicsector/transforming-student-communications-how-dallas-college-modernized-its-call-center-with-aws/
   summary: Launched customer on Amazon Connect and ConnectPath SaaS platform.
+  date: '2024-12-19'
   tags:
     - case-study
     - amazon-connect
@@ -160,6 +177,7 @@
 - title: End User Computing at CloudHesive
   url: https://www.slideshare.net/CloudHesive/end-user-computing-at-cloudhesivepptx
   summary: Presented at AWS End User Computing Workshop in Atlanta.
+  date: '2023-02-02'
   tags:
     - cloudhesive
     - aws
@@ -169,6 +187,7 @@
 - title: 'Fix: CFN QuickStart — Connect Integration Perficient MS Dynamics'
   url: https://github.com/aws-ia/cfn-ps-connect-integration-perficient-msdynamics/pull/24
   summary: Corrected issues in the CloudFormation QuickStart for Amazon Connect and MS Dynamics integration.
+  date: '2024-06-28'
   tags:
     - aws
     - open-source
@@ -177,8 +196,9 @@
     - github
     - authored
 - title: 'Fix: PSTN Dial-In for Amazon Chime SDK with SIP Media Application'
-  url: https://github.com/aws-samples/chime-sipmediaapplication-samples/pull/1
+  url: https://github.com/patrickhannah/chime-sipmediaapplication-samples
   summary: Contributed documentation updates to PSTN dial-in for Amazon Chime SDK with SIP Media Application.
+  date: '2020-11-24'
   tags:
     - aws
     - open-source
@@ -188,6 +208,7 @@
 - title: 'Fix: Voicemail for Amazon Connect'
   url: https://github.com/amazon-connect/voicemail-for-amazon-connect/pull/43
   summary: Pull request fixing issues in the Voicemail for Amazon Connect open source project.
+  date: '2020-10-28'
   tags:
     - aws
     - open-source
@@ -195,8 +216,9 @@
     - github
     - authored
 - title: 'Fix: WithSecure Cloud Security Wiki'
-  url: https://github.com/WithSecureLabs/cloud-wiki
+  url: https://github.com/ReversecLabs/cloud-wiki/pull/26
   summary: Pull request correcting content in open source cloud security knowledge base.
+  date: '2022-07-27'
   tags:
     - open-source
     - security
@@ -205,6 +227,7 @@
 - title: Migrating Magento to AWS — Whitepaper (PDF)
   url: https://d1.awsstatic.com/whitepapers/migrating-magento-to-aws.pdf
   summary: Co-authored AWS whitepaper on migrating Magento/Adobe Commerce to AWS.
+  date: '2020-04-21'
   tags:
     - aws
     - whitepaper
@@ -214,6 +237,7 @@
 - title: Microservice Deployment on Amazon EC2 Container Service — AWS Meet Up
   url: https://www.cloudhesive.com/blog-posts/learn-everything-you-need-to-know-about-microservice-deployment-on-amazon-ec2-container-service-at-septembers-aws-meet-up-in-weston-fl/
   summary: AWS User Group meetup covering microservice deployment on ECS, presented by Patrick Hannah.
+  date: '2016-09-15'
   tags:
     - cloudhesive
     - aws
@@ -226,6 +250,7 @@
 - title: Modernization of Your AWS-Based SaaS Platform (Fort Lauderdale)
   url: https://www.slideshare.net/slideshow/modernization-of-your-aws-based-saas-platform-short/271322724
   summary: Presented at AWS User Groups of Florida Meetup in Fort Lauderdale on modernizing AWS-based SaaS platforms.
+  date: '2024-08-21'
   tags:
     - cloudhesive
     - aws
@@ -237,6 +262,7 @@
 - title: Modernization of Your AWS-Based SaaS Platform (New York)
   url: https://www.slideshare.net/slideshow/modernization-of-your-aws-based-saas-platform/270515907
   summary: Presented at AWS New York Official Meetup on modernizing AWS-based SaaS platforms.
+  date: '2024-07-25'
   tags:
     - cloudhesive
     - aws
@@ -247,6 +273,7 @@
 - title: MSP Day 2025 — Partner Panel
   url: https://app.events.ringcentral.com/events/msp-day-2025/replay/cut_10825d4a-fbf0-4d17-b513-4c91c2cb9ffb
   summary: Panelist at MSP Day 2025 Partner Panel discussing managed services on AWS.
+  date: '2025-05-28'
   tags:
     - aws
     - managed-services
@@ -257,6 +284,7 @@
 - title: Patrick Hannah — CMMC Day Speaker
   url: https://cmmcday.org/speaker/patrick-hannah/
   summary: Speaker profile for Patrick Hannah at CMMC Day in Washington, DC, covering cloud compliance and managed services.
+  date: '2023-05-15'
   tags:
     - conference
     - events
@@ -268,14 +296,16 @@
 - title: re:Invent Recap 2022
   url: https://www.slideshare.net/CloudHesive/reinvent-recap-2022
   summary: Hosted, prepared and presented a recap of AWS Re:Invent 2021 at AWS User Group Virtual Meetup.
+  date: '2022-04-19'
   tags:
     - aws-reinvent
     - events
     - community
     - authored
 - title: Reclaim Your Cloud Virtual Event — Service Provider Day
-  url: https://cloudcheckr.com/event/reclaim-your-public-cloud-event-service-provider-day-cloudcheckr/
+  url: https://web.archive.org/web/20210322142942/https://cloudcheckr.com/event/reclaim-your-public-cloud-event-service-provider-day-cloudcheckr/
   summary: Participated in the Reclaim Your Cloud Virtual Event Service Provider Day with CloudCheckr.
+  date: '2021-03-31'
   tags:
     - aws
     - cloud-migration
@@ -285,7 +315,8 @@
     - authored
 - title: re:Invent Survival Guide
   url: https://www.cloudhesive.com/blog-posts/reinvent-survival-guide/
-  summary: Practical tips and advice for getting the most out of attending AWS re:Invent, authored by Patrick Hannah.
+  summary: CloudHesive post announcing Patrick Hannah's AWS re:Invent 2016 lightning talk, "The Survival Guide."
+  date: '2016-11-22'
   tags:
     - cloudhesive
     - aws-reinvent
@@ -295,6 +326,7 @@
 - title: Security, Operations and Observability on AWS with Datadog
   url: https://www.youtube.com/watch?v=FzQmEG7onUg
   summary: Presented on security, operations and observability on AWS with a co-presenter from Datadog.
+  date: '2024-08-27'
   tags:
     - cloudhesive
     - aws
@@ -306,6 +338,7 @@
 - title: Serverless and Generative AI on AWS — AWS User Groups of Florida
   url: https://www.slideshare.net/slideshows/serverless-generative-ai-on-aws-aws-user-groups-of-florida/266528455
   summary: Presented at AWS User Group on serverless and generative AI services on AWS.
+  date: '2024-02-27'
   tags:
     - aws
     - serverless
@@ -316,6 +349,7 @@
 - title: Serverless Without Code — Lambda
   url: https://www.slideshare.net/CloudHesive/serverless-without-code-lambda
   summary: Created and presented on serverless at SoFlo DevCon.
+  date: '2022-04-16'
   tags:
     - aws
     - serverless
@@ -326,6 +360,7 @@
 - title: Supporting Your CMMC Initiatives with Sumo Logic
   url: https://www.slideshare.net/CloudHesive/supporting-your-cmmc-initiatives-with-sumo-logic
   summary: Overview of CMMC, its impact, and how AWS services help address compliance controls.
+  date: '2022-09-13'
   tags:
     - security
     - compliance
@@ -336,6 +371,7 @@
 - title: Technical Review — Mastering AWS Security
   url: https://www.amazon.com/Mastering-AWS-Security-Strengthen-environment/dp/1805125443
   summary: Technical reviewer for 'Mastering AWS Security' by a fellow AWS Community Builder.
+  date: '2024-04-26'
   tags:
     - aws
     - security
@@ -345,6 +381,7 @@
 - title: This Is My Architecture — ConnectPath on AWS
   url: https://www.youtube.com/watch?v=weT3nKnOFDg&list=PLhr1KZpdzukdeX8mQ2qO73bg6UKQHYsHb&index=1
   summary: Recorded a 'This Is My Architecture' segment at AWS Re:Invent describing the architecture of the ConnectPath platform.
+  date: '2024-01-23'
   tags:
     - aws-reinvent
     - connectpath
@@ -558,7 +595,7 @@
 - title: ConnectPath CX — Avaya Replacement Platform
   url: https://www.prweb.com/releases/connectpath-cx-is-the-go-to-cloud-contact-center-as-a-service-platform-ccaas-to-replace-aging-avaya-systems-840156434.html
   summary: Announced ConnectPath CX as the go-to CCaaS platform to replace aging Avaya systems via Amazon Connect.
-  date: '2023-01-01'
+  date: '2023-02-21'
   tags:
     - cloudhesive
     - connectpath
@@ -633,9 +670,9 @@
     - speaking
     - conference
 - title: CloudHesive Achieves AWS Service Ready Designation for Amazon Connect
-  url: https://www.prweb.com/releases/CloudHesive_Achieves_AWS_Service_Ready_Designation_for_Amazon_Connect/prweb19453891.htm
+  url: https://www.prweb.com/releases/cloudhesive-achieves-aws-service-ready-designation-for-amazon-connect-872960634.html
   summary: Achieved AWS Service Ready Designation for Amazon Connect, verifying best practices and production customer success.
-  date: '2022-01-01'
+  date: '2023-07-26'
   tags:
     - cloudhesive
     - aws
@@ -868,9 +905,10 @@
     - speaking
     - conference
 - title: Amazon Redshift Review Reveals Quirks, Frustrations
-  url: http://searchaws.techtarget.com/tip/Amazon-Redshift-review-reveals-quirks-frustrations
+  url: https://web.archive.org/web/20160930013337/http://searchaws.techtarget.com:80/tip/Amazon-Redshift-review-reveals-quirks-frustrations
   summary: Quoted in Tech Target article on Amazon Redshift.
-  date: '2016-01-01'
+  date: '2016-09-01'
+  datePrecision: month
   tags:
     - aws
     - data
@@ -879,6 +917,7 @@
 - title: 20 Public Sector Partners Achieve Government and Education Competencies
   url: https://aws.amazon.com/blogs/publicsector/20-public-sector-partners-achieve-government-and-education-competencies/
   summary: Highlights 20 AWS partners that achieved government and education competencies in the AWS Partner Network.
+  date: '2019-06-10'
   tags:
     - aws-partner-network
     - public-sector
@@ -889,6 +928,7 @@
 - title: 'A Visit to Latin America: Collaboration with the Cloud'
   url: https://aws.amazon.com/blogs/publicsector/a-visit-to-latin-america-collaboration-with-the-cloud/
   summary: Explores AWS cloud collaboration and expansion initiatives across Latin America for the public sector.
+  date: '2018-06-12'
   tags:
     - aws-partner-network
     - public-sector
@@ -897,12 +937,13 @@
     - cloudhesive
 - title: AJE Group Optimizes Analytics Workloads by Adopting AWS
   url: https://aws.amazon.com/solutions/case-studies/aje-case-study/
-  summary: AWS case study on how AJE Group modernized its contact center with Amazon Connect and GenAI, achieving 60% reduction in wait times.
+  summary: AWS case study on how AJE Group, with CloudHesive, built a corporate analytics platform on Amazon Redshift, cutting ETL times by 35% and infrastructure costs by 15%.
+  date: '2024-02-01'
+  datePrecision: month
   tags:
     - case-study
     - cloudhesive
-    - amazon-connect
-    - contact-center
+    - redshift
     - analytics
     - latin-america
     - cost-optimization
@@ -918,6 +959,8 @@
 - title: Amazon FSx for Windows File Server Partners
   url: https://aws.amazon.com/fsx/windows/partners/
   summary: Official directory of AWS partners offering solutions around Amazon FSx for Windows File Server.
+  date: '2018-11-01'
+  datePrecision: month
   tags:
     - partner-directory
     - windows
@@ -926,6 +969,7 @@
 - title: Amazon FSx for Windows File Server Partners Help You Realize the Benefits
   url: https://aws.amazon.com/blogs/apn/amazon-fsx-for-windows-file-server-partners-help-you-realize-the-benefits-of-windows-file-storage/
   summary: APN blog on how certified AWS partners help customers migrate to FSx for Windows File Server.
+  date: '2018-12-11'
   tags:
     - aws-partner-network
     - windows
@@ -943,6 +987,7 @@
 - title: Announcing the 2025 Geo and Global AWS Partners of the Year
   url: https://aws.amazon.com/blogs/apn/announcing-the-2025-geo-and-global-aws-partners-of-the-year/
   summary: Announces the 2025 geo and global AWS Partner Award winners.
+  date: '2025-12-01'
   tags:
     - aws-partner-awards
     - apn-recognition
@@ -951,6 +996,7 @@
 - title: Announcing the Winners of the 2020 AWS Public Sector Partners Awards
   url: https://aws.amazon.com/blogs/publicsector/announcing-winners-2020-aws-public-sector-partners-awards/
   summary: Reveals winners of the 2020 AWS Public Sector Partner Awards.
+  date: '2020-07-29'
   tags:
     - aws-partner-awards
     - public-sector
@@ -960,6 +1006,7 @@
 - title: Announcing the Winners of the 2021 AWS Global Public Sector Partner Awards
   url: https://aws.amazon.com/blogs/publicsector/announcing-winners-2021-aws-global-public-sector-partners-award/
   summary: Announces the 2021 global public sector partner award winners.
+  date: '2021-06-15'
   tags:
     - aws-partner-awards
     - public-sector
@@ -969,6 +1016,7 @@
 - title: AWS Announces the New Amazon Inspector for Continual Vulnerability Management
   url: https://aws.amazon.com/about-aws/whats-new/2021/11/amazon-inspector-continual-vulnerability-management/
   summary: AWS announcement of the redesigned Amazon Inspector service for automated vulnerability scanning.
+  date: '2021-11-29'
   tags:
     - aws-announcement
     - security
@@ -977,6 +1025,7 @@
 - title: AWS Elemental Partner Forum Miami
   url: https://awselemental-forum-miami.splashthat.com/
   summary: Event landing page for the AWS Elemental Partner Forum in Miami.
+  date: '2018-11-06'
   tags:
     - events
     - aws-elemental
@@ -992,17 +1041,20 @@
     - cybersecurity
     - trend-micro
     - security
-- title: AWS Shield Advanced / Amazon Inspector Partners
+- title: Amazon Inspector Partners
   url: https://aws.amazon.com/inspector/partners/
   summary: Directory of AWS partners offering security solutions around Amazon Inspector.
+  date: '2021-11-01'
+  datePrecision: month
   tags:
     - partner-directory
     - security
     - amazon-inspector
     - aws-partner-network
 - title: Best Practices in Secure Cloud Migration (SecureWorld / Thales)
-  url: https://www.secureworldexpo.com/resources/secure-cloud-migration-thales
+  url: https://web.archive.org/web/20190820091047/https://www.secureworldexpo.com/resources/secure-cloud-migration-thales
   summary: SecureWorld resource on best practices for secure cloud migration.
+  date: '2018-10-30'
   tags:
     - security
     - cloud-migration
@@ -1012,6 +1064,7 @@
 - title: CloudBees Launches New DevOps Managed Services Program — DEVOPSdigest
   url: http://www.devopsdigest.com/cloudbees-launches-new-devops-managed-services-program
   summary: News coverage of CloudBees' launch of a new DevOps managed services program.
+  date: '2017-08-31'
   tags:
     - devops
     - managed-services
@@ -1037,6 +1090,7 @@
 - title: CloudHesive Accelerates Amazon Connect Growth with ConnectPath CX
   url: https://www.cloudhesive.com/news/cloudhesive-accelerates-amazon-connect-growth-with-connectpath-cx-and-strengthens-its-leadership-in-aws-contact-centers/
   summary: CloudHesive strengthens its position in the cloud contact center ecosystem with ConnectPath CX built on Amazon Connect.
+  date: '2026-02-03'
   tags:
     - cloudhesive
     - connectpath
@@ -1046,6 +1100,7 @@
 - title: CloudHesive CTO to Present at ITExpo 2025 (Press Release)
   url: https://www.prweb.com/releases/cloudhesive-cto-to-present-at-itexpo-2025-announces-major-enhancements-to-connectpath-302373795.html/
   summary: Press release announcing Patrick Hannah's ITExpo 2025 presentation on ConnectPathCX enhancements.
+  date: '2025-02-11'
   tags:
     - cloudhesive
     - connectpath
@@ -1056,6 +1111,8 @@
 - title: CloudHesive Cuts Alert Volume by 50% with Arctic Wolf and AWS
   url: https://aws.amazon.com/solutions/case-studies/cloudhesive-case-study/
   summary: AWS case study on how CloudHesive partnered with Arctic Wolf to reduce security alert noise by 50%.
+  date: '2025-08-01'
+  datePrecision: month
   tags:
     - case-study
     - cloudhesive
@@ -1066,6 +1123,7 @@
 - title: CloudHesive Cuts Alert Volume by 50% with Arctic Wolf and AWS (CloudHesive)
   url: https://www.cloudhesive.com/news/cloudhesive-cuts-alert-volume-by-50-and-strengthens-customer-security-with-arctic-wolf-and-aws/
   summary: CloudHesive's own announcement on partnering with Arctic Wolf to reduce security alert noise by 50%.
+  date: '2025-08-22'
   tags:
     - cloudhesive
     - security
@@ -1074,13 +1132,16 @@
     - msp
     - partner-announcements
 - title: CloudHesive Named Top 10 Fastest Growing DevOps Solutions Providers
-  url: https://www.cloudhesive.com/blog-posts/cloudhesive-named-as-one-of-the-top-10-fastest-growing-devops-solutions-providers/
+  url: https://www.cloudhesive.com/news/cloudhesive-named-as-one-of-the-top-10-fastest-growing-devops-solutions-providers/
   summary: CloudHesive recognized by Insights Success magazine as a leading DevOps solutions provider.
+  date: '2017-11-22'
   tags:
     - cloudhesive
 - title: 'Vertice Customer Story: CloudHesive'
   url: https://www.vertice.one/customer-stories/cloudhesive
   summary: Vertice customer story featuring CloudHesive's use of the platform for SaaS spend management.
+  date: '2024-01-01'
+  datePrecision: year
   tags:
     - cloudhesive
     - case-study
@@ -1101,6 +1162,7 @@
 - title: Congrats to Our 2024 AWS Ambassador Award Winners
   url: https://aws.amazon.com/blogs/apn/congrats-to-our-2024-aws-ambassador-award-winners-and-meet-the-newest-aws-ambassadors/
   summary: Announces the 2024 AWS Ambassador Award winners and newest Ambassadors.
+  date: '2024-11-07'
   tags:
     - aws-ambassador
     - apn-recognition
@@ -1110,6 +1172,7 @@
 - title: Congrats to Our 2025 AWS Ambassador Award Winners
   url: https://aws.amazon.com/blogs/apn/congrats-to-our-2025-aws-ambassador-award-winners-and-meet-our-new-aws-ambassadors/
   summary: Announces the 2025 AWS Ambassador Award winners and new Ambassadors.
+  date: '2025-09-29'
   tags:
     - aws-ambassador
     - apn-recognition
@@ -1117,8 +1180,9 @@
     - awards
     - aws-partner-network
 - title: Contributors — Migrating Magento / Adobe Commerce to AWS (Whitepaper)
-  url: https://docs.aws.amazon.com/whitepapers/latest/migrating-magento-open-source-adobe-commerce-to-aws/contributors.html
+  url: https://web.archive.org/web/20240307013123/https://docs.aws.amazon.com/whitepapers/latest/migrating-magento-open-source-adobe-commerce-to-aws/contributors.html
   summary: Credits page for the AWS whitepaper on migrating Magento to AWS, listing CloudHesive as contributing author.
+  date: '2023-07-19'
   tags:
     - whitepaper
     - ecommerce
@@ -1129,6 +1193,7 @@
 - title: Doubling Down on Cloud Security (GovLoop)
   url: https://www.govloop.com/doubling-cloud-security/
   summary: GovLoop article on strategies for strengthening cloud security posture.
+  date: '2018-03-21'
   tags:
     - security
     - government
@@ -1137,6 +1202,7 @@
 - title: How the City of Atlanta Transformed Its Customer Service with Amazon Connect
   url: https://aws.amazon.com/blogs/publicsector/how-the-city-of-atlanta-transformed-its-department-of-customer-service-with-amazon-connect/
   summary: Atlanta's 311 contact center modernized with Amazon Connect and ConnectPath, cutting after-call work by 50%.
+  date: '2025-09-09'
   tags:
     - case-study
     - amazon-connect
@@ -1148,6 +1214,8 @@
 - title: Implementing and Administering Cisco Solutions 200-301 CCNA Exam Guide
   url: https://www.amazon.com/-/es/Implementing-Administering-Cisco-Solutions-200-301/dp/1835887481
   summary: CCNA 200-301 certification exam preparation book.
+  date: '2025-07-01'
+  datePrecision: month
   tags:
     - training-resources
     - networking
@@ -1158,6 +1226,7 @@
 - title: Improved, Automated Vulnerability Management with a New Amazon Inspector
   url: https://aws.amazon.com/blogs/aws/improved-automated-vulnerability-management-for-cloud-workloads-with-a-new-amazon-inspector/
   summary: AWS News Blog on improvements to Amazon Inspector for automated vulnerability scanning.
+  date: '2021-11-29'
   tags:
     - aws-announcement
     - security
@@ -1167,6 +1236,7 @@
 - title: Introducing the AWS Digital Customer Experience Competency
   url: https://aws.amazon.com/blogs/apn/introducing-the-aws-digital-customer-experience-competency-program/
   summary: APN blog introducing the AWS Digital Customer Experience Competency program.
+  date: '2019-03-04'
   tags:
     - aws-partner-network
     - competencies
@@ -1176,6 +1246,8 @@
 - title: IVR Modernization at Your Pace | Amazon Connect
   url: https://aws.amazon.com/connect/amazon-connect-accelerate-ivr-modernization/
   summary: AWS landing page on incremental IVR modernization using Amazon Connect.
+  date: '2025-01-01'
+  datePrecision: year
   tags:
     - amazon-connect
     - contact-center
@@ -1185,6 +1257,7 @@
 - title: 'Know Before You Go: AWS Partner''s Guide to re:Invent 2022'
   url: https://aws.amazon.com/blogs/apn/know-before-you-go-an-aws-partners-guide-to-reinvent-2022/
   summary: Pre-conference preparation guide for AWS Partners attending re:Invent 2022.
+  date: '2022-11-15'
   tags:
     - aws-reinvent
     - conference
@@ -1193,6 +1266,7 @@
 - title: 'Know Before You Go: AWS Partner''s Guide to re:Invent 2023'
   url: https://aws.amazon.com/blogs/apn/know-before-you-go-an-aws-partners-guide-to-reinvent-2023/
   summary: Pre-conference preparation guide for AWS Partners attending re:Invent 2023.
+  date: '2023-11-16'
   tags:
     - aws-reinvent
     - conference
@@ -1201,6 +1275,7 @@
 - title: New APN Programs Available for AWS for Windows Partners
   url: https://aws.amazon.com/blogs/apn/new-apn-programs-available-for-aws-for-windows-partners/
   summary: Announces new APN program offerings for AWS partners specializing in Windows workloads.
+  date: '2018-04-04'
   tags:
     - aws-partner-network
     - windows
@@ -1209,6 +1284,7 @@
 - title: New AWS Partner Program Launches and Updates at re:Invent 2023
   url: https://aws.amazon.com/blogs/apn/new-aws-partner-program-launches-and-updates-announced-at-reinvent-2023/
   summary: Summarizes all new AWS Partner Program launches and updates at re:Invent 2023.
+  date: '2023-12-01'
   tags:
     - aws-reinvent
     - aws-partner-network
@@ -1217,6 +1293,7 @@
 - title: New AWS Solutions Consulting Offer — Centricity Secure Workplace for Government
   url: https://aws.amazon.com/ru/about-aws/whats-new/2020/11/New-AWS-Solutions-Consulting-Offer-Centricity-Secure-Workplace-for-Government/
   summary: AWS announcement of CloudHesive's Centricity Secure Workplace consulting offer for government agencies.
+  date: '2020-11-27'
   tags:
     - aws-announcement
     - security
@@ -1227,6 +1304,7 @@
 - title: New AWS Solutions Consulting Offer — Voicemail Queues for Amazon Connect
   url: https://aws.amazon.com/about-aws/whats-new/2021/01/new-aws-solutions-consulting-offer-voicemail-queues-for-amazon-connect/
   summary: AWS announcement of CloudHesive's voicemail queues consulting offer for Amazon Connect.
+  date: '2021-01-04'
   tags:
     - aws-announcement
     - amazon-connect
@@ -1237,6 +1315,7 @@
 - title: New for Amazon GuardDuty — Malware Protection for Amazon EBS Volumes
   url: https://aws.amazon.com/blogs/aws/new-for-amazon-guardduty-malware-detection-for-amazon-ebs-volumes/
   summary: Announces new Amazon GuardDuty capability for malware detection on EBS volumes.
+  date: '2022-07-26'
   tags:
     - aws-announcement
     - security
@@ -1246,6 +1325,7 @@
 - title: New for AWS CloudFormation — Quickly Retry Stack Operations from the Point of Failure
   url: https://aws.amazon.com/blogs/aws/new-for-aws-cloudformation-quickly-retry-stack-operations-from-the-point-of-failure/
   summary: AWS News Blog on new CloudFormation capability to retry failed stack deployments from the point of failure.
+  date: '2021-08-30'
   tags:
     - aws-announcement
     - cloudformation
@@ -1262,6 +1342,7 @@
 - title: Optimize Your Contact Center Experience with Amazon Connect Ready Partners
   url: https://aws.amazon.com/blogs/apn/optimize-your-contact-center-experience-with-amazon-connect-ready-partners/
   summary: APN blog showcasing Amazon Connect Ready program partners.
+  date: '2023-07-26'
   tags:
     - aws-partner-network
     - amazon-connect
@@ -1270,6 +1351,7 @@
 - title: 'Our Public Sector Partners in Action: Healthcare, Data Visualization, and Remote Work'
   url: https://aws.amazon.com/blogs/publicsector/public-sector-partners-healthcare-data-visualization-remote-work/
   summary: Spotlights AWS public sector partners working on healthcare, data visualization, and remote work.
+  date: '2020-03-26'
   tags:
     - aws-partner-network
     - public-sector
@@ -1279,6 +1361,8 @@
 - title: Partners | Amazon SES
   url: https://aws.amazon.com/ses/partners/
   summary: Directory of AWS partners for Amazon SES email delivery.
+  date: '2023-01-01'
+  datePrecision: year
   tags:
     - partner-directory
     - email
@@ -1287,6 +1371,8 @@
 - title: Partners | AWS End User Messaging
   url: https://aws.amazon.com/end-user-messaging/partners/
   summary: Directory of AWS partners for End User Messaging (SMS, push, email).
+  date: '2024-01-01'
+  datePrecision: year
   tags:
     - partner-directory
     - messaging
@@ -1294,7 +1380,8 @@
     - end-user-messaging
 - title: Reimagine Customer Experiences with AWS at Customer Contact Week 2024
   url: https://aws.amazon.com/blogs/contact-center/aws-at-customer-contact-week-2024/
-  summary: Recap of AWS's presence at Customer Contact Week 2024.
+  summary: Preview of AWS at Customer Contact Week 2024, naming CloudHesive among the partners at the AWS booth.
+  date: '2024-05-03'
   tags:
     - amazon-connect
     - contact-center
@@ -1304,6 +1391,7 @@
 - title: 'Remote Workforce, Web Portal, and DevSecOps: Three Focus Areas for Cybersecurity'
   url: https://aws.amazon.com/blogs/publicsector/remote-workforce-web-portal-devsecops-three-focus-areas-cybersecurity/
   summary: AWS public sector blog on three critical cybersecurity priorities.
+  date: '2020-10-15'
   tags:
     - security
     - devsecops
@@ -1313,6 +1401,7 @@
 - title: Say Hello to 165 AWS Specialization Partners Added or Returning in January
   url: https://aws.amazon.com/blogs/apn/say-hello-to-165-aws-specialization-partners-added-or-returning-in-january/
   summary: Monthly APN roundup welcoming 165 partners with AWS specialization designations.
+  date: '2024-02-19'
   tags:
     - aws-partner-network
     - competencies
@@ -1321,6 +1410,7 @@
 - title: Say Hello to 178 AWS Partners Added or Renewed in August
   url: https://aws.amazon.com/blogs/apn/say-hello-to-178-aws-service-delivery-competency-msp-and-service-ready-partners-added-or-renewed-in-august/
   summary: Monthly APN roundup welcoming 178 partners including CloudHesive.
+  date: '2023-09-18'
   tags:
     - aws-partner-network
     - msp
@@ -1331,6 +1421,7 @@
 - title: Say Hello to 29 New AWS Competency, MSP, and Service Delivery Partners — January
   url: https://aws.amazon.com/blogs/apn/say-hello-to-29-new-aws-competency-msp-and-service-delivery-partners-added-in-january/
   summary: Monthly APN roundup welcoming 29 new partners.
+  date: '2019-02-13'
   tags:
     - aws-partner-network
     - msp
@@ -1340,6 +1431,7 @@
 - title: Say Hello to 77 New AWS Competency, MSP, and Service Delivery Partners — March
   url: https://aws.amazon.com/blogs/apn/say-hello-to-77-new-aws-competency-msp-and-service-delivery-partners-added-in-march/
   summary: Monthly APN roundup welcoming 77 new partners including CloudHesive.
+  date: '2019-04-16'
   tags:
     - aws-partner-network
     - msp
@@ -1350,6 +1442,7 @@
 - title: SFTA Microservices Summit — September 27, 2018
   url: https://www.youtube.com/watch?v=cvoQzPM6pvE&feature=share
   summary: YouTube recording of the SFTA Microservices Summit covering microservices architecture.
+  date: '2018-09-27'
   tags:
     - video
     - microservices
@@ -1369,6 +1462,7 @@
 - title: 'Transforming Student Communications: Dallas College Modernizes Its Call Center with AWS'
   url: https://aws.amazon.com/blogs/publicsector/transforming-student-communications-how-dallas-college-modernized-its-call-center-with-aws/
   summary: Case study on how Dallas College modernized its student communications call center.
+  date: '2024-12-19'
   tags:
     - case-study
     - amazon-connect
@@ -1378,6 +1472,7 @@
 - title: Why Next-Generation MSPs Need Next-Generation Monitoring
   url: https://aws.amazon.com/blogs/apn/why-next-generation-msps-need-next-generation-monitoring/
   summary: APN blog on why modern MSPs need advanced monitoring tools.
+  date: '2017-07-10'
   tags:
     - msp
     - monitoring
