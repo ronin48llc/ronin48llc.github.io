@@ -146,7 +146,14 @@ permalink: /presentations
       <div class="pres-info">
         <div class="pres-title">{{ pres.title }}</div>
         {% if pres.date %}
+          {% comment %} datePrecision: month | year when the exact day isn't known {% endcomment %}
+          {% if pres.datePrecision == "month" %}
+          <div class="pres-date">{{ pres.date | date: "%B %Y" }}</div>
+          {% elsif pres.datePrecision == "year" %}
+          <div class="pres-date">{{ pres.date | date: "%Y" }}</div>
+          {% else %}
           <div class="pres-date">{{ pres.date | date: "%B %-d, %Y" }}</div>
+          {% endif %}
         {% endif %}
         {% if pres.description %}
           <div class="pres-desc">{{ pres.description }}</div>

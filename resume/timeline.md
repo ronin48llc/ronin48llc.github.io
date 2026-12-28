@@ -163,7 +163,7 @@ permalink: /timeline
 
   // Presentations (speaking, content)
   {% for item in site.data.presentations %}
-  items.push({ title: {{ item.title | jsonify }}, type: "contribution", start: "{{ item.date | date: '%Y-%m' }}", end: "event", tags: {{ item.tags | jsonify }} });
+  items.push({ title: {{ item.title | jsonify }}, type: "contribution", start: "{% if item.datePrecision == 'year' %}{{ item.date | date: '%Y' }}{% else %}{{ item.date | date: '%Y-%m' }}{% endif %}", end: "event", tags: {{ item.tags | jsonify }} });
   {% endfor %}
 
   // Sort descending
