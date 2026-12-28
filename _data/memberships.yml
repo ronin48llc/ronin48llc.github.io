@@ -107,6 +107,7 @@
     - community
     - leadership
   start: 2015-01
+  datePrecision: year
   url: https://www.meetup.com/south-florida-aws-user-group/
 - title: AWS Certification SME — Item Development Workshop (Mar 2021)
   category: Former Roles
@@ -122,7 +123,7 @@
   start: 2020-10
   end: 2021-10
   url: https://aws.amazon.com/certification/certification-sme-program/
-- title: AWS APN Ambassador
+- title: AWS Ambassador
   category: Former Roles
   tags:
     - aws
@@ -150,6 +151,7 @@
     - aws
     - consulting
   start: 2020-01
+  datePrecision: year
 - title: AWS Partner Well-Architected Lead
   category: Former Roles
   tags:
@@ -175,5 +177,6 @@
   tags:
     - community
   start: 2013-01
+  datePrecision: year
   end: 2022-07
   url: https://www.oneblood.org/

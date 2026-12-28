@@ -34,7 +34,7 @@ A mix of technology, leadership, business, and whatever else catches my attentio
 
 ### Reviewed
 
-- **Mastering AWS Security** — Strengthen your cloud environment using AWS security features and services (technical reviewer)
+- **Mastering AWS Security, Second Edition** — Strengthen your cloud environment using AWS security features coupled with proven strategies (technical reviewer)
 - **Implementing and Administering Cisco Solutions 200-301 CCNA Exam Guide** — Glen D. Singh and Neil Anderson (post-publication reviewer)
 
 ---

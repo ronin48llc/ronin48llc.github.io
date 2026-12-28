@@ -101,7 +101,7 @@ permalink: /memberships
     <div class="work-title">
       {% if item.url %}<a href="{{ item.url }}" target="_blank" rel="noopener">{{ item.title }} ↗</a>{% else %}{{ item.title }}{% endif %}
     </div>
-    <div class="work-dates">Since {{ item.start }}</div>
+    <div class="work-dates">Since {% if item.datePrecision == 'year' %}{{ item.start | slice: 0, 4 }}{% else %}{{ item.start }}{% endif %}</div>
     <div class="work-tags">
       {% for tag in item.tags %}
         <span class="work-tag" data-tag="{{ tag }}">{{ tag }}</span>
@@ -119,7 +119,7 @@ permalink: /memberships
     <div class="work-title">
       {% if item.url %}<a href="{{ item.url }}" target="_blank" rel="noopener">{{ item.title }} ↗</a>{% else %}{{ item.title }}{% endif %}
     </div>
-    <div class="work-dates">{{ item.start }}{% if item.end %} — {{ item.end }}{% endif %}</div>
+    <div class="work-dates">{% if item.datePrecision == 'year' %}{{ item.start | slice: 0, 4 }}{% else %}{{ item.start }}{% endif %}{% if item.end %} — {{ item.end }}{% endif %}</div>
     <div class="work-tags">
       {% for tag in item.tags %}
         <span class="work-tag" data-tag="{{ tag }}">{{ tag }}</span>
