@@ -227,7 +227,7 @@
   - reinvent
   - video
 - title: CloudHesive x Datadog Webinar
-  date: '2024-09-13'
+  date: '2024-08-27'
   description: Security, operations and observability on AWS with Datadog.
   pdf: slides-pdf/cloudhesivexdatadogwebinar-240913173854-99e03cea.pdf
   tags:
@@ -263,7 +263,7 @@
   - webinar
   - well-architected
 - title: Datadog x CloudHesive — Security, Operations and Observability
-  date: '2024-09-13'
+  date: '2024-08-27'
   description: Presented on security, operations and observability on AWS with Datadog.
   video: videos/Datadog x CloudHesive.webm
   videoUrl: https://www.youtube.com/watch?v=FzQmEG7onUg
@@ -305,9 +305,9 @@
   - sqs
   - video
   - webinar
-- title: Modernization of Your AWS-Based SaaS Platform (New York)
-  date: '2024-08-26'
-  description: Presented at AWS New York Official Meetup on modernizing AWS-based SaaS platforms.
+- title: Modernization of Your AWS-Based SaaS Platform (Fort Lauderdale)
+  date: '2024-08-21'
+  description: Presented at AWS User Groups of Florida Meetup on modernizing AWS-based SaaS platforms.
   pdf: slides-pdf/modernizationofyourawsbasedsaasplatform-short-jorgespeakernotes-240826132719-575a8b02.pdf
   tags:
   - active-directory
@@ -340,13 +340,14 @@
   - saas
   - serverless
   - service-catalog
+  - south-florida
   - speaking
   - systems-manager
   - trusted-advisor
   - well-architected
-- title: Modernization of Your AWS-Based SaaS Platform (Fort Lauderdale)
-  date: '2024-07-26'
-  description: Presented at AWS User Groups of Florida Meetup on modernizing AWS-based SaaS platforms.
+- title: Modernization of Your AWS-Based SaaS Platform (New York)
+  date: '2024-07-25'
+  description: Presented at AWS New York Official Meetup on modernizing AWS-based SaaS platforms.
   pdf: slides-pdf/modernizationofyourawsbasedsaasplatform-240726013959-863fb305.pdf
   tags:
   - active-directory
@@ -377,7 +378,6 @@
   - saas
   - serverless
   - soc2
-  - south-florida
   - speaking
   - sso
   - systems-manager
@@ -436,7 +436,7 @@
   - rds
   - speaking
 - title: Serverless and Generative AI on AWS
-  date: '2024-02-28'
+  date: '2024-02-27'
   description: Presented at AWS User Groups of Florida on serverless and generative AI services.
   pdf: slides-pdf/serverlessgenerativeai-edit-240228015114-d976e79d.pdf
   tags:
@@ -814,7 +814,7 @@
   - vpc
   - workspaces
 - title: AWS User Groups of Florida — Contact Center on AWS
-  date: '2023-01-01'
+  date: '2023-03-31'
   description: Lunch & Learn on AWS Re:Invent Updates and ConnectPath CX.
   video: videos/LUNCH & LEARN ｜  ＂AWS re：Invent Updates & Connect Path CX＂.webm
   videoUrl: https://www.youtube.com/watch?v=n7Vwn1kZxb4
@@ -859,8 +859,8 @@
   - vpc
   - workspaces
 - title: Lightning Talk — Culture, Communications and Presenting
-  date: '2023-01-01'
-  description: Internal lightning talk on culture, communications and presenting.
+  date: '2025-04-22'
+  description: Lightning talk at a NAMER AWS Ambassador Meetup on culture, communications and presenting.
   pdf: slides-pdf/Lightning Talk - Culture, Communications and Presenting.pdf
   tags:
   - aws-backup
@@ -869,8 +869,9 @@
   - lightning-talk
   - speaking
 - title: Lightning Talk — Safe Experimentation in Production
-  date: '2023-01-01'
-  description: Lightning talk on safe experimentation in production environments.
+  date: '2024-09-01'
+  datePrecision: month
+  description: Lightning talk at the 2024 AWS Ambassador Global Summit on safe experimentation in production environments.
   pdf: slides-pdf/Lightning Talk - Safe Experimentation in Production.pdf
   tags:
   - bedrock
@@ -884,8 +885,8 @@
   - operations
   - serverless
 - title: Lightning Talk — Streaming Media
-  date: '2023-01-01'
-  description: Lightning talk on streaming media services.
+  date: '2025-11-13'
+  description: Lightning talk at an AWS Ambassador Meetup on streaming media services.
   pdf: slides-pdf/Lightning Talk - Streaming Media.pdf
   tags:
   - ai
@@ -899,8 +900,8 @@
   - rekognition
   - streaming
 - title: Lightning Talk — Value Creation
-  date: '2023-01-01'
-  description: Lightning talk on value creation in cloud services.
+  date: '2024-07-25'
+  description: Lightning talk at a NAMER AWS Ambassador Meetup on value creation for AWS partners.
   pdf: slides-pdf/Lightning Talk - Value Creation.pdf
   tags:
   - cloud
@@ -908,9 +909,9 @@
   - lightning-talk
   - sso
   - strategy
-- title: Lightning Talk — Patrick
-  date: '2023-01-01'
-  description: Lightning talk presentation.
+- title: Lightning Talk — 10 Things I Learned in 10 Years
+  date: '2024-04-11'
+  description: Lightning talk at a NAMER AWS Ambassador Meetup on lessons learned as an AWS Partner.
   pdf: slides-pdf/Lightning Talk - Patrick.pdf
   tags:
   - iac
@@ -918,15 +919,15 @@
   - lightning-talk
   - speaking
 - title: Pecha Kucha — Patrick Hannah
-  date: '2023-01-01'
-  description: Pecha Kucha style rapid-fire presentation.
+  date: '2024-04-11'
+  description: Pecha Kucha style rapid-fire presentation at a NAMER AWS Ambassador Meetup.
   pdf: slides-pdf/Pecha Kucha Patrick.pdf
   tags:
   - speaking
   - pecha-kucha
 - title: AWS Partner Equip Video
-  date: '2023-01-01'
-  description: AWS Partner program equip video featuring Patrick Hannah.
+  date: '2025-05-19'
+  description: 'Featured in an AWS PartnerEquip: Virtual 2025 session.'
   video: videos/Patrick_partner_Equip_Video.mp4
   tags:
   - amazon-connect
@@ -938,9 +939,9 @@
   - omnichannel
   - partner
   - video
-- title: AWS User Group — Live Recording
-  date: '2023-01-01'
-  description: Live recording from AWS User Group event.
+- title: Junior Achievement of South Florida — Video Message
+  date: '2021-01-21'
+  description: Short recorded video for Junior Achievement of South Florida.
   video: videos/IMG_6856.MOV
   tags:
   - aws
@@ -1177,8 +1178,8 @@
   - waf
   - well-architected
 - title: Doubling Down on Cloud Security
-  date: '2022-01-01'
-  description: Presentation on strengthening cloud security posture.
+  date: '2018-03-21'
+  description: Presented at the GovLoop Virtual Summit (Tech Trends You Need to Know in Government) on strengthening cloud security posture.
   video: videos/Doubling Down on Cloud Security.mp4
   tags:
   - aws
@@ -1207,9 +1208,9 @@
   - speaking
   - video
   - waf
-- title: CloudHesive Demo Reel
-  date: '2022-01-01'
-  description: CloudHesive product and services demo reel.
+- title: MSP Day 2025 — Partner Panel
+  date: '2025-05-28'
+  description: Panelist at the AWS MSP Day 2025 Partner Panel (Americas session) discussing managed services on AWS.
   video: videos/vlc-output.mp4
   tags:
   - amazon-connect
@@ -1227,9 +1228,9 @@
   - machine-learning
   - managed-services
   - migration
-  - product
   - public-sector
   - rds
+  - speaking
   - systems-manager
   - video
 - title: NIST Cybersecurity Framework (CSF) on the Public Cloud
@@ -1267,6 +1268,7 @@
   - workspaces
 - title: Security on AWS (2021)
   date: '2021-12-14'
+  datePrecision: year
   description: Security on AWS presentation for user group meetup.
   pdf: slides-pdf/securityonaws-211214153405.pdf
   tags:
@@ -1309,6 +1311,7 @@
   - workspaces
 - title: 5 Minutes on Security
   date: '2021-12-14'
+  datePrecision: year
   description: Quick security overview presentation.
   pdf: slides-pdf/5minutesonsecurity-211214153303.pdf
   tags:
@@ -1362,7 +1365,7 @@
   - well-architected
   - workspaces
 - title: Security on AWS — 2021 Edition Meetup
-  date: '2021-04-09'
+  date: '2021-04-08'
   description: Security on AWS presentation for community meetup.
   pdf: slides-pdf/securityonaws2021editionmeetup-211214153520.pdf
   tags:
@@ -1404,7 +1407,7 @@
   - windows
   - workspaces
 - title: Amazon Connect Bootcamp
-  date: '2021-04-09'
+  date: '2021-03-31'
   description: Amazon Connect bootcamp presentation.
   pdf: slides-pdf/amazonconnectbootcamppresentation-210409223727.pdf
   tags:
@@ -1443,7 +1446,7 @@
   - workshop
   - workspaces
 - title: AWS 2020 Year in Review — Re:Invent Recap
-  date: '2021-04-09'
+  date: '2021-02-25'
   description: Recap of AWS Re:Invent 2020 and year in review.
   pdf: slides-pdf/aws2020yearinreviewreinventrecap-210409223018.pdf
   tags:
@@ -1552,7 +1555,7 @@
   - well-architected
   - workspaces
 - title: Exploring Contact Lens and Amazon Connect
-  date: '2021-04-09'
+  date: '2020-08-19'
   description: Exploring Contact Lens analytics capabilities with Amazon Connect.
   pdf: slides-pdf/exploringcontactlensandamazonconnect-210409222941.pdf
   tags:
@@ -1587,7 +1590,7 @@
   - systems-manager
   - transcribe
 - title: Fort Lauderdale Tech Talks — The Future is the Cloud
-  date: '2021-04-09'
+  date: '2020-01-27'
   description: Presented at Fort Lauderdale Tech Talks on cloud adoption.
   pdf: slides-pdf/fortlauderdaletechtalks-thefutureisthecloud-210409223524.pdf
   tags:
@@ -1611,7 +1614,7 @@
   - speaking
   - systems-manager
 - title: Security on AWS — 2021 Edition Meetup
-  date: '2021-04-09'
+  date: '2021-04-08'
   description: Security on AWS presentation recorded at community meetup.
   video: videos/Security on AWS, 2021 Edition Meetup [my2h2TLMzPE].mkv
   videoUrl: https://www.youtube.com/watch?v=my2h2TLMzPE
@@ -1661,7 +1664,7 @@
   - waf
   - workspaces
 - title: Exploring Contact Lens and Amazon Connect
-  date: '2021-04-09'
+  date: '2020-08-19'
   description: Exploring Contact Lens analytics with Amazon Connect.
   video: videos/Exploring Contact Lens and Amazon Connect [SD4vQNfNgn4].mkv
   videoUrl: https://www.youtube.com/watch?v=SD4vQNfNgn4
@@ -1688,7 +1691,7 @@
   - transcribe
   - video
 - title: Security on AWS — 2021 Edition (User Group)
-  date: '2021-04-09'
+  date: '2021-04-08'
   description: Security on AWS presentation for AWS User Group meetup (alternate version).
   pdf: slides-pdf/securityonaws2021editionmeetup-210409222224.pdf
   tags:
@@ -1730,7 +1733,7 @@
   - windows
   - workspaces
 - title: AWS 2020 Year in Review — Re:Invent Recap
-  date: '2021-01-01'
+  date: '2021-02-25'
   description: Video recap of AWS Re:Invent 2020.
   video: videos/AWS 2020 Year in Review reInvent ReCap [YRPTcE0RwYg].mkv
   videoUrl: https://www.youtube.com/watch?v=YRPTcE0RwYg
@@ -1777,7 +1780,8 @@
   - vpc
   - workspaces
 - title: Introduction to Virtual Private Cloud (VPC)
-  date: '2021-01-01'
+  date: '2018-01-01'
+  datePrecision: year
   description: Introduction to AWS VPC networking concepts.
   video: videos/Introduction to Virtual Private Cloud (VPC).mp4
   tags:
@@ -1905,7 +1909,7 @@
   - well-architected
   - workspaces
 - title: AWS Elemental Partner Forum Miami
-  date: '2019-12-16'
+  date: '2018-11-06'
   description: Presented at AWS Elemental Partner Forum in Miami.
   pdf: slides-pdf/awselementalpartnerforummiami-191216214340.pdf
   tags:
@@ -1928,7 +1932,8 @@
   - waf
   - workspaces
 - title: Best Practices — AWS Elemental and Media Services
-  date: '2019-12-16'
+  date: '2019-05-01'
+  datePrecision: month
   description: Best practices for AWS Elemental and Media Services.
   pdf: slides-pdf/cloudhesive-bestpracticesawselementalandmediaservices-191216213926.pdf
   tags:
@@ -2018,7 +2023,8 @@
   - well-architected
   - workspaces
 - title: Driving Business Agility with AWS Serverless (Atlanta)
-  date: '2019-12-16'
+  date: '2019-03-01'
+  datePrecision: month
   description: Presented on AWS Serverless for business agility.
   pdf: slides-pdf/cloudhesive-drivingbusinessagilitywithawsserverless-atlanta-191216214108.pdf
   tags:
@@ -2049,7 +2055,8 @@
   - waf
   - windows
 - title: The Value of Next Generation Managed Services
-  date: '2019-12-16'
+  date: '2019-01-01'
+  datePrecision: year
   description: Presented on next-generation managed services.
   pdf: slides-pdf/cloudhesive-thevalueofnextgenerationmanagedservices-191216213209.pdf
   tags:
@@ -2128,9 +2135,10 @@
   - waf
   - well-architected
   - workspaces
-- title: EMX 2019
-  date: '2019-04-01'
-  description: CloudHesive presentation at EMX 2019.
+- title: Best Practices on AWS Media Services (Live Webinar)
+  date: '2019-03-01'
+  datePrecision: month
+  description: Live webinar with AWS Elemental on best practices for AWS Media Services.
   pdf: slides-pdf/emx2019-chlogo1-190401042422.pdf
   tags:
   - amazon-connect
@@ -2139,7 +2147,6 @@
   - cdn
   - cloudhesive
   - cloudwatch
-  - conference
   - customer-experience
   - direct-connect
   - ec2
@@ -2158,9 +2165,11 @@
   - serverless
   - speaking
   - streaming
+  - webinar
   - windows
 - title: Microsoft on AWS — Implementation Guidance and Best Practices
-  date: '2019-03-19'
+  date: '2019-01-01'
+  datePrecision: year
   description: Implementation guidance for Microsoft workloads on AWS.
   pdf: slides-pdf/cloudhesive-microsoftonaws-implementationguidanceandbestpractices-190319174610.pdf
   tags:
@@ -2187,7 +2196,8 @@
   - systems-manager
   - windows
 - title: Add IoT to Your Machine Learning Powered Blockchain Contact Center
-  date: '2019-03-19'
+  date: '2019-01-01'
+  datePrecision: year
   description: Lighthearted buzzword-laden presentation on emerging AWS services.
   pdf: slides-pdf/cloudhesive-addiottoyourmachinelearningpoweredblockchaincontactcenter-190319163540.pdf
   tags:
@@ -2256,7 +2266,7 @@
   - systems-manager
   - waf
 - title: AWS Re:Invent 2018 Recap
-  date: '2018-12-12'
+  date: '2018-12-11'
   description: Recap of AWS Re:Invent 2018 for user group meetup.
   pdf: slides-pdf/awsreinvent2018recap-181212153256.pdf
   tags:
@@ -2349,7 +2359,7 @@
   - speaking
   - video
 - title: Big Data and Machine Learning on AWS
-  date: '2018-04-20'
+  date: '2018-04-18'
   description: Presented on big data and machine learning services on AWS.
   pdf: slides-pdf/bigdataandmachinelearningonaws-180420134608.pdf
   tags:
@@ -2376,7 +2386,8 @@
   - transcribe
   - windows
 - title: Re:Invent Recap — AWS Meetup (2017)
-  date: '2017-12-20'
+  date: '2017-12-01'
+  datePrecision: month
   description: Recap of AWS Re:Invent 2017 for user group meetup.
   pdf: slides-pdf/reinventrecap-awsmeetup-171220183641.pdf
   tags:
@@ -2420,6 +2431,7 @@
   - vpc
 - title: Amazon Connect — Technical Introduction and Use Cases
   date: '2017-12-11'
+  datePrecision: year
   description: Technical introduction to Amazon Connect with use cases.
   pdf: slides-pdf/amazonconnecttechnicalintroductionusecases-171211221607.pdf
   tags:
@@ -2448,7 +2460,7 @@
   - s3
   - speaking
 - title: AWS 101 and the Benefits of Migrating to the Cloud
-  date: '2017-12-11'
+  date: '2017-12-07'
   description: ITPalooza 2017 — AWS 101 and cloud migration benefits.
   pdf: slides-pdf/aws101andthebenefitsofmigratingtothecloud-171211221330.pdf
   tags:
@@ -2501,7 +2513,7 @@
   - windows
   - workspaces
 - title: AWS 101 — An Introduction to the Amazon Cloud
-  date: '2017-09-28'
+  date: '2017-09-27'
   description: Introduction to AWS cloud services for beginners.
   pdf: slides-pdf/aws101-anintroductiontotheamazoncloud-170928124708.pdf
   tags:
@@ -2579,7 +2591,7 @@
   - speaking
   - vpc
 - title: Introduction to AWS and Docker on ECS
-  date: '2017-07-18'
+  date: '2016-09-15'
   description: Introduction to Docker containers on Amazon ECS.
   pdf: slides-pdf/introductiontoawsanddockeronecs-170718203544.pdf
   tags:
@@ -2630,8 +2642,9 @@
   - vpc
   - waf
   - workspaces
-- title: Introduction to AWS (July 2017)
-  date: '2017-07-18'
+- title: Introduction to AWS
+  date: '2016-07-01'
+  datePrecision: month
   description: General introduction to AWS services.
   pdf: slides-pdf/introductiontoawsjuly-170718203634.pdf
   tags:
@@ -2682,7 +2695,8 @@
   - waf
   - workspaces
 - title: AWS Summit New York Recap 2016
-  date: '2017-07-18'
+  date: '2016-08-01'
+  datePrecision: month
   description: Recap of AWS Summit New York 2016.
   pdf: slides-pdf/awssummitnewyorkrecap2016-170718203217.pdf
   tags:
@@ -2701,7 +2715,7 @@
   - speaking
   - well-architected
 - title: Cloudifying Your Security Operations on AWS
-  date: '2017-07-18'
+  date: '2015-12-10'
   description: Presented on cloud security operations on AWS.
   pdf: slides-pdf/cloudifyingyoursecurityoperationsonaws-170718203412.pdf
   tags:
@@ -2754,7 +2768,7 @@
   - waf
   - workspaces
 - title: Automating Operations with Machine Learning on AWS
-  date: '2017-07-18'
+  date: '2016-04-05'
   description: Presented on using ML to automate cloud operations.
   pdf: slides-pdf/automatingoperationswithmachinelearningonaws-170718202625.pdf
   tags:
@@ -2769,7 +2783,7 @@
   - sso
   - windows
 - title: Modernizing DevOps
-  date: '2017-07-18'
+  date: '2017-04-13'
   description: Presented on modern DevOps practices.
   pdf: slides-pdf/modernizingdevops-170718203740.pdf
   tags:
@@ -2803,9 +2817,9 @@
   - systems-manager
   - trusted-advisor
   - windows
-- title: Modernizing Your AWS Deployment (2017)
-  date: '2017-07-18'
-  description: Presented on modernizing AWS deployments.
+- title: Modernizing Your AWS Deployment (2016)
+  date: '2016-01-28'
+  description: Presented at the AWS Fort Lauderdale User Group on modernizing AWS deployments; repeated in Boca Raton in April 2016.
   pdf: slides-pdf/modernizingyourawsdeployment-170718203939.pdf
   tags:
   - active-directory
@@ -2839,6 +2853,7 @@
   - workspaces
 - title: DevOps on AWS
   date: '2017-07-18'
+  datePrecision: year
   description: Presented on DevOps practices on AWS.
   pdf: slides-pdf/devopsonaws-170718201342.pdf
   tags:
@@ -2879,6 +2894,7 @@
   - windows
 - title: Amazon Connect Overview
   date: '2017-07-18'
+  datePrecision: year
   description: Overview of Amazon Connect for CloudHesive.
   pdf: slides-pdf/amazonconnectoverview-cloudhesive-170718201557.pdf
   tags:
@@ -2904,6 +2920,7 @@
   - s3
 - title: Amazon WorkSpaces Overview
   date: '2017-07-18'
+  datePrecision: year
   description: Overview of Amazon WorkSpaces for end user computing.
   pdf: slides-pdf/amazonworkspacesoverview-cloudhesive-170718201557.pdf
   tags:
