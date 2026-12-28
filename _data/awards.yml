@@ -61,12 +61,13 @@
     - saas
     - contact-center
     - product-award
-- title: 2025 Certification All Stars Recognition
-  summary: Recognized in the 2025 AWS Certification All Stars program for outstanding achievement in AWS certifications.
+- title: AWS Ambassador — Certification All-Star Award (2025)
+  summary: Awarded to AWS Ambassadors who possessed all active AWS certifications at the date issued (March 2025).
   start: 2025-03
   tags:
     - aws
     - certification
+    - ambassador
     - apn-recognition
 - title: CloudHesive Recognized in Omdia Rankings
   summary: CloudHesive recognized in Omdia industry rankings for cloud and managed services capabilities.
@@ -77,7 +78,7 @@
     - apn-recognition
     - third-party-validation
 - title: AWS Ambassador Program — Top Ambassador Award
-  summary: First employee accepted into the program. Multi-year renewals with recognition in certifications and evangelization of AWS, including contribution to certification exams as a subject matter expert. Received the Top Ambassador Award in September 2023.
+  summary: The first CloudHesive employee accepted into the program. Multi-year renewals with recognition in certifications and evangelization of AWS, including contribution to certification exams as a subject matter expert. Received the Top Ambassador Award in September 2023.
   start: 2023-09
   tags:
     - aws
@@ -102,7 +103,7 @@
     - saas
     - contact-center
     - product-award
-- title: AWS Ambassador — Certification All-Star Award
+- title: AWS Ambassador — Certification All-Star Award (2023)
   summary: Awarded to AWS Ambassadors who possessed all active AWS certifications at the date issued (September 2023).
   start: 2023-09
   tags:

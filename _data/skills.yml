@@ -36,7 +36,7 @@
     - aws
     - certification
     - cloud
-- title: AWS Certified CloudOps Engineer
+- title: AWS Certified CloudOps Engineer – Associate
   category: AWS Certifications
   tags:
     - aws
@@ -180,7 +180,12 @@
   tags:
     - aws
     - contact-center
-- title: Anynode Basic and Advanced
+- title: anynode Advanced Online
+  category: Other Certifications
+  tags:
+    - certification
+    - telephony
+- title: anynode Basic Online
   category: Other Certifications
   tags:
     - certification

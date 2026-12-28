@@ -1,3 +1,27 @@
+- title: Conference Organizer — AWS User Group Alpharetta
+  category: Memberships
+  tags:
+    - aws
+    - community
+    - leadership
+  start: 2026-10
+  url: https://www.meetup.com/aws-user-group-alpharetta/
+- title: Conference Organizer — Amazon Connect User Group - Americas (Virtual)
+  category: Memberships
+  tags:
+    - aws
+    - community
+    - leadership
+    - contact-center
+  start: 2026-07
+  url: https://www.meetup.com/amazon-connect-user-group-acug/
+- title: Assistant Den Leader — Scouting America
+  category: Memberships
+  tags:
+    - community
+    - leadership
+  start: 2026-05
+  url: https://www.scouting.org/
 - title: American Mensa
   category: Memberships
   tags:
@@ -12,7 +36,7 @@
     - leadership
   start: 2026-03
   url: https://aws.amazon.com/developer/community/stars/
-- title: IEEE
+- title: IEEE (Computer Society)
   category: Memberships
   tags:
     - engineering
@@ -40,14 +64,21 @@
     - appsec
   start: 2026-03
   url: https://owasp.org/
+- title: Judge — Lanier Regional Technology Competition
+  category: Former Roles
+  tags:
+    - community
+    - education
+  start: 2025-01
 - title: CMMC Day Program Committee Member
-  category: Memberships
+  category: Former Roles
   tags:
     - cmmc
     - compliance
     - security
     - community
-  start: 2024-01
+  start: 2023-11
+  end: 2026-05
   url: https://cmmcday.com/
 - title: FinOps Foundation
   category: Memberships
@@ -62,7 +93,7 @@
     - aws
     - community
   start: 2021-05
-  end: 2025-05
+  end: 2026-05
   url: https://aws.amazon.com/developer/community/community-builders/community-builders-directory/?cb-cards.sort-by=item.additionalFields.cbName&cb-cards.sort-order=asc&awsf.builder-category=*all&awsf.location=*all&awsf.year=*all&cb-cards.q=patrick%2Bhannah&cb-cards.q_operator=AND
 - title: ISC2 Member
   category: Memberships
@@ -90,8 +121,15 @@
   tags:
     - aws
     - certification
+  start: 2021-03
+- title: AWS Certification SME — Specialty
+  category: Former Roles
+  tags:
+    - aws
+    - certification
   start: 2020-10
   end: 2021-10
+  url: https://aws.amazon.com/certification/certification-sme-program/
 - title: AWS APN Ambassador
   category: Former Roles
   tags:
@@ -107,7 +145,13 @@
     - aws
     - certification
   start: 2020-08
-  end: 2020-10
+- title: South Florida Tech Hub Member
+  category: Former Roles
+  tags:
+    - community
+  start: 2020-01
+  end: 2022-07
+  url: https://techhubfl.org/
 - title: AWS Partner Network (APN) Immersion Day Practitioner
   category: Former Roles
   tags:
@@ -127,4 +171,17 @@
     - certification
     - data
   start: 2019-12
-  end: 2020-03
+- title: ITPalooza Speaker
+  category: Former Roles
+  tags:
+    - speaking
+    - community
+  start: 2015-12
+  end: 2022-07
+- title: OneBlood Donor
+  category: Former Roles
+  tags:
+    - community
+  start: 2013-01
+  end: 2022-07
+  url: https://www.oneblood.org/

@@ -512,7 +512,7 @@
   - s3
   - video
 - title: Amazon Connect AI — Shaping the Future of Customer Interactions (Nov 2023)
-  date: '2023-12-30'
+  date: '2023-11-09'
   description: Presented on GenAI and the future of customer experience with Amazon Connect.
   pdf: slides-pdf/amazonconnectai-shapingthefutureofcustomerinteractions-genaiandthefutureofcustomerexperience-231230111748-eec7e8df.pdf
   tags:
@@ -604,51 +604,6 @@
   - vpc
   - webinar
   - workspaces
-- title: Accelerating Business and Research Through AI in the CMMC Domain
-  date: '2023-05-19'
-  description: Presented at CMMC Day in Washington, DC on automation and AI.
-  pdf: slides-pdf/acceleratingbusinessandresearchthroughautomationandartificialintelligenceinthecmmcdomain-230519210933-eb3b94ce.pdf
-  tags:
-  - ai
-  - blockchain
-  - cdn
-  - cmmc
-  - compliance
-  - comprehend
-  - conference
-  - cost-optimization
-  - devops
-  - ecr
-  - ecs
-  - education
-  - eks
-  - generative-ai
-  - government
-  - guardduty
-  - iam
-  - iot
-  - kubernetes
-  - lex
-  - llm
-  - machine-learning
-  - macie
-  - managed-services
-  - migration
-  - monitoring
-  - nist
-  - organizations
-  - polly
-  - rds
-  - rekognition
-  - sagemaker
-  - security
-  - serverless
-  - speaking
-  - sso
-  - systems-manager
-  - transcribe
-  - well-architected
-  - windows
 - title: Amazon Connect — Rethink Your Contact Center with CloudHesive
   date: '2023-05-19'
   description: Presented to a public sector audience on Contact Center as a Service with Amazon Connect.
@@ -701,7 +656,7 @@
   - workspaces
 - title: CMMC Day — Accelerating Business and Research Through Automation and AI
   date: '2023-05-15'
-  description: PDF of the CMMC Day presentation on cloud, security and AI/ML.
+  description: Presented at CMMC Day in Washington, DC, on cloud, security, automation and AI/ML in the CMMC domain.
   pdf: pdfs/cmmc-day-accelerating-business-and-research-through-automation-and-ai.pdf
   tags:
   - ai
@@ -738,6 +693,7 @@
   - sagemaker
   - security
   - serverless
+  - speaking
   - sso
   - systems-manager
   - transcribe
@@ -1054,7 +1010,7 @@
   - webinar
   - zero-trust
 - title: Supporting Your CMMC Initiatives with Sumo Logic
-  date: '2022-09-15'
+  date: '2022-09-13'
   description: Overview of CMMC, its impact, and how AWS services help address compliance controls.
   pdf: slides-pdf/rackmultipart20220820-4-zaz4ve-220915132502-bfdaa54d.pdf
   tags:
@@ -1102,7 +1058,7 @@
   - sumo-logic
   - video
 - title: DEV301 — Serverless Data and Analytics on AWS
-  date: '2022-05-20'
+  date: '2022-05-19'
   description: Presented on serverless data and analytics at AWS Summit Atlanta.
   pdf: slides-pdf/dev301patrickserverlessdataandanalyticsonawsforoperations-sc-220520141540-5d0d444d.pdf
   tags:
@@ -1176,7 +1132,7 @@
   - systems-manager
   - well-architected
 - title: Serverless Without Code — Lambda
-  date: '2022-04-18'
+  date: '2022-04-16'
   description: Created and presented on serverless at SoFlo DevCon.
   pdf: slides-pdf/serverlesswithoutcode-220418222046.pdf
   tags:
@@ -1277,7 +1233,7 @@
   - systems-manager
   - video
 - title: NIST Cybersecurity Framework (CSF) on the Public Cloud
-  date: '2021-12-14'
+  date: '2021-12-09'
   description: Presented at CAMP IT Conferences on NIST CSF in the public cloud.
   pdf: slides-pdf/nistcybersecurityframeworkcsfonthepubliccloud-211214153120.pdf
   tags:
@@ -1536,7 +1492,7 @@
   - windows
   - workspaces
 - title: AWS Spotlight Series — Modernization and Security with AWS
-  date: '2021-04-09'
+  date: '2020-07-16'
   description: Presented on modernization and security with AWS.
   pdf: slides-pdf/awsspotlightseries-modernizationandsecuritywithaws-210409223154.pdf
   tags:
@@ -1905,7 +1861,7 @@
   - whitepaper
   - writing
 - title: Best Practices in Secure Cloud Migration
-  date: '2019-12-16'
+  date: '2018-10-30'
   description: Presented at Secure World Expo on secure cloud migration with Thales.
   pdf: slides-pdf/bestpracticesinsecurecloudmigration-191216214503.pdf
   tags:
@@ -2010,7 +1966,7 @@
   - waf
   - windows
 - title: Build and Manage a Highly Secure Cloud Environment on AWS
-  date: '2019-12-16'
+  date: '2019-08-01'
   description: Webinar with CloudCheckr on building secure cloud environments.
   pdf: slides-pdf/cloudhesive-buildandmanageahighlysecurecloudenvironmentonawsandazure-191216213405.pdf
   tags:
@@ -2121,7 +2077,7 @@
   - trusted-advisor
   - well-architected
 - title: Winning Governance Strategies for the Technology Disruptions of our Time
-  date: '2019-12-16'
+  date: '2018-06-22'
   description: Presented at ISACA South Florida Chapter on governance strategies.
   pdf: slides-pdf/winninggovernancestrategiesforthetechnologydisruptionsofourtime-191216214635.pdf
   tags:
@@ -2271,7 +2227,7 @@
   - transcribe
   - windows
 - title: DVC03 — Scaling and Supporting your Production App (Re:Invent 2018)
-  date: '2019-01-24'
+  date: '2018-11-27'
   description: Presented at AWS Re:Invent 2018 on scaling and supporting production applications.
   pdf: slides-pdf/reinvent2018-scalingandsupportingyourproductionapp-190124145317.pdf
   tags:
@@ -2610,7 +2566,7 @@
   - well-architected
   - workspaces
 - title: Re:Invent Lightning Talk — The Survival Guide
-  date: '2017-07-18'
+  date: '2016-11-28'
   description: Lightning talk at AWS Re:Invent on surviving the conference.
   pdf: slides-pdf/reinvent-lightningtalk-thesurvivalguide-170718204033.pdf
   tags:
@@ -2965,7 +2921,7 @@
   - windows
   - workspaces
 - title: What it Means to be a Next Generation MSP
-  date: '2017-07-18'
+  date: '2017-07-12'
   description: Webinar on next generation managed service providers.
   pdf: slides-pdf/whatitmeanstobeanext-generationmsp-cloudhesive-170718201047.pdf
   tags:

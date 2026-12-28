@@ -14,6 +14,19 @@
     - architecture
     - leadership
     - cloud
+- title: Independent Consultant — Ronin 48
+  period: March 2026 – April 2026
+  start: 2026-03
+  end: 2026-04
+  location: Atlanta, GA (Remote)
+  bullets:
+    - Consulted on AWS architecture and migration, Amazon Connect and contact center modernization, security and compliance (SOC/PCI), and integrating generative AI into products with Amazon Bedrock and Amazon Q.
+  tags:
+    - aws
+    - consulting
+    - contact-center
+    - security
+    - ai
 - title: CTO — CloudHesive, LLC
   period: September 2014 – March 2026
   start: 2014-09
@@ -28,7 +41,7 @@
     - Developed a standard set of measures against these teams to use in board level reports.
     - Was CTO through the company's growth from its first office in Fort Lauderdale (2014) to offices in Buenos Aires (2017), Norfolk and Chile (2019), a growth funding round led by Strattam Capital (2021), and the acquisition of Eplexity (2023).
     - Developed Product and Service offerings in Managed Services, Contact Center, End User Computing, Media, Compliance and Research Segments.
-    - Accepted as the first employee into the AWS Ambassador Program with multi-year renewals and recognition in certifications and evangelization of AWS, including contribution to certification exams as a subject matter expert.
+    - Accepted as the first CloudHesive employee into the AWS Ambassador Program with multi-year renewals and recognition in certifications and evangelization of AWS, including contribution to certification exams as a subject matter expert.
     - Led the process of demonstrating competency around workload migration with AWS, resulting in recognition through the AWS Migration Competency and eligibility for the Migration Acceleration Program (MAP).
     - Leveraged MAP and MAP-aligned processes to engage with prospective customers in working sessions, demonstrating maturity levels through Migration Readiness Assessments (MRAs), opportunities for improvement, and the economics of migration and operation of workloads on AWS, including financial offset offered through MAP.
     - Worked with customers to understand their current standards, desired objectives and current footing on the public cloud to design, build and operate to-be approaches from migration preparation through Landing Zone/Control Tower creation to assessment, planning and migration of individual workloads.
@@ -60,7 +73,7 @@
     - ai
     - serverless
     - compliance
-- title: Senior Manager, Production Engineering — Pegasystems, Inc.
+- title: Senior Manager, Cloud Production Engineering — Pegasystems, Inc.
   period: February 2011 – September 2014
   start: 2011-02
   end: 2014-09

@@ -147,7 +147,7 @@ permalink: /timeline
   {% if item.category == "Memberships" or item.category == "Volunteering" %}
   items.push({ title: {{ item.title | jsonify }}, type: "membership", start: {{ item.start | jsonify }}, end: {{ item.end | default: nil | jsonify }}, tags: {{ item.tags | jsonify }} });
   {% elsif item.category == "Former Roles" %}
-  items.push({ title: {{ item.title | jsonify }}, type: "membership", start: {{ item.start | jsonify }}, end: {{ item.end | default: nil | jsonify }}, tags: {{ item.tags | jsonify }} });
+  items.push({ title: {{ item.title | jsonify }}, type: "membership", start: {{ item.start | jsonify }}, end: {{ item.end | default: "event" | jsonify }}, tags: {{ item.tags | jsonify }} });
   {% endif %}
   {% endfor %}
 
