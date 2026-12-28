@@ -150,7 +150,9 @@ permalink: /selected-works
   </div>
 
   <div id="works-list">
-  {% for work in site.data.selected-works %}
+  {% comment %} Newest first; undated items last ("first" puts nils first, then reverse) {% endcomment %}
+  {% assign works = site.data.selected-works | sort: "date", "first" | reverse %}
+  {% for work in works %}
     <div class="work-item" data-tags="{{ work.tags | join: ' ' }}">
       <div class="work-title">
         {% if work.url and work.url != "" %}<a href="{{ work.url }}" target="_blank" rel="noopener">{{ work.title }}</a>{% else %}{{ work.title }}{% endif %}

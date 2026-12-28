@@ -1,11 +1,12 @@
 # Selected Works — press, publications, mentions, and references
-# Sorted: authored content (alphabetical), then dated items (newest first), then mentions (alphabetical)
+# The page sorts by date (newest first, undated items last), so order in this file doesn't matter.
 #
 # Fields:
 #   title:   (required) Title
 #   url:     (optional) Link
 #   summary: (optional) Short description
-#   date:    (optional) Date in YYYY-MM-DD format
+#   date:    (optional) Date as a quoted 'YYYY-MM-DD' string (quote it: the page sorts on it)
+#   datePrecision: (optional) year when only the year is known (date is then Jan 1); shows "YYYY"
 #   tags:    (optional) Array of tag strings
 
 - title: Accelerating CMMC Compliance with the Cloud — PreVeil Webinar
