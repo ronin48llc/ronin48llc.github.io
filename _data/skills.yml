@@ -135,12 +135,40 @@
     - aws
     - microcredential
     - networking
+- title: AWS Data Lakehouse Demonstrated
+  category: AWS Microcredentials
+  tags:
+    - aws
+    - microcredential
+    - data
+- title: AWS Data Streaming Demonstrated
+  category: AWS Microcredentials
+  tags:
+    - aws
+    - microcredential
+    - data
+    - streaming
+- title: AWS Databases for Agentic AI Demonstrated
+  category: AWS Microcredentials
+  tags:
+    - aws
+    - microcredential
+    - data
+    - ai
+    - generative-ai
 - title: AWS Incident Response Demonstrated
   category: AWS Microcredentials
   tags:
     - aws
     - microcredential
     - security
+- title: AWS Securing Agent Identities Demonstrated
+  category: AWS Microcredentials
+  tags:
+    - aws
+    - microcredential
+    - security
+    - ai
 - title: AWS Serverless Demonstrated
   category: AWS Microcredentials
   tags:
@@ -195,7 +223,13 @@
   tags:
     - aws
     - end-user-computing
-- title: FinOps Certified Practitioner (2021–2026)
+- title: FinOps Certified Engineer
+  category: Other Certifications
+  tags:
+    - certification
+    - cloud
+    - finops
+- title: FinOps Certified Practitioner (Renewed 2026)
   category: Other Certifications
   tags:
     - certification
@@ -229,6 +263,16 @@
     - aws
     - accreditation
     - sales
+- title: 'AWS Partner: Forward Deployed Engineer (FDE) – Advanced (2026)'
+  category: AWS Partner Accreditations
+  tags:
+    - aws
+    - accreditation
+- title: 'AWS Partner: Forward Deployed Engineer (FDE) – Validated (2026)'
+  category: AWS Partner Accreditations
+  tags:
+    - aws
+    - accreditation
 - title: 'AWS Partner: Sales Accredited (2026)'
   category: AWS Partner Accreditations
   tags:
@@ -286,6 +330,13 @@
     - training
     - contact-center
     - data
+- title: 'AWS Knowledge: Amazon WorkSpaces Migrations'
+  category: AWS Training Badges
+  tags:
+    - aws
+    - training
+    - end-user-computing
+    - migration
 - title: 'AWS Knowledge: AWS Communication Developer Services Fundamentals'
   category: AWS Training Badges
   tags:
@@ -326,6 +377,13 @@
     - generative-ai
     - sales
 - title: 'AWS Partner: Agentic AI Essentials'
+  category: AWS Training Badges
+  tags:
+    - aws
+    - training
+    - ai
+    - generative-ai
+- title: 'AWS Partner: Agentic AI Technical Learning Plan Assessment'
   category: AWS Training Badges
   tags:
     - aws
@@ -404,12 +462,25 @@
     - training
     - ai
     - generative-ai
+- title: 'AWS Partner: Kiro Learning Plan Assessment'
+  category: AWS Training Badges
+  tags:
+    - aws
+    - training
+    - ai
+    - development
 - title: 'AWS Partner: Managed Services Providers Essentials'
   category: AWS Training Badges
   tags:
     - aws
     - training
     - managed-services
+- title: 'AWS Partner: Marketplace Learning Plan Assessment'
+  category: AWS Training Badges
+  tags:
+    - aws
+    - training
+    - aws-marketplace
 - title: 'AWS Partner: Migration Essentials'
   category: AWS Training Badges
   tags:
