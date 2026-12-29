@@ -369,9 +369,9 @@
     - monitoring
     - events
     - authored
-- title: Technical Review — Mastering AWS Security
+- title: Technical Review — Mastering AWS Security, Second Edition
   url: https://www.amazon.com/Mastering-AWS-Security-Strengthen-environment/dp/1805125443
-  summary: Technical reviewer for 'Mastering AWS Security' by a fellow AWS Community Builder.
+  summary: Technical reviewer for 'Mastering AWS Security – Second Edition' (Packt, 2024) by Laurent Mathieu, a fellow AWS Community Builder.
   date: '2024-04-26'
   tags:
     - aws
@@ -502,6 +502,7 @@
     - ai
     - generative-ai
     - speaking
+    - authored
 - title: CloudHesive Wins Deloitte Technology Fast 500 Award
   url: https://www.prweb.com/releases/cloudhesive-wins-prestigious-deloitte-technology-fast-500-award-301992127.html
   summary: Recognized as a Deloitte Technology Fast 500 award recipient, acknowledging CloudHesive among the 500 fastest-growing technology companies in North America.
@@ -511,24 +512,6 @@
     - award
     - deloitte
     - press
-- title: 'Amazon Connect & AI: Shaping the Future of Customer Interactions (Chicago)'
-  url: https://cloud.marketing.cloudhesive.com/GenAIndCX_Chicago
-  summary: Presented on Amazon Connect and AI for customer experience.
-  date: '2023-11-09'
-  tags:
-    - aws
-    - contact-center
-    - ai
-    - speaking
-- title: 'Amazon Connect & AI: Shaping the Future of Customer Interactions'
-  url: https://cloud.marketing.cloudhesive.com/GenAIandCX
-  summary: Presented on Amazon Connect and AI for customer experience.
-  date: '2023-10-18'
-  tags:
-    - aws
-    - contact-center
-    - ai
-    - speaking
 - title: Dextr Flex Evolves to ConnectPath CX
   url: https://www.prweb.com/releases/the-next-generation-of-contact-center-as-a-service-ccaas-platforms-dextr-flex-evolves-to-connectpath-cx-885134371.html
   summary: Announced the rebranding of Dextr Flex to ConnectPath CX, the next generation CCaaS platform powered by Amazon Connect.
@@ -538,16 +521,6 @@
     - connectpath
     - contact-center
     - press
-- title: 'Webinar: Accelerating CMMC Compliance with the Cloud'
-  url: https://www.preveil.com/webinar-accelerating-cmmc-compliance-with-the-cloud-a-case-study/
-  summary: Case study webinar with PreVeil on CMMC compliance.
-  date: '2023-06-21'
-  tags:
-    - compliance
-    - cmmc
-    - security
-    - cloud
-    - speaking
 - title: 'Utilizing Cloud-based Resources: Efficiently Collaborate & Analyze Data'
   url: https://carahevents.carahsoft.com/Event/Details/374043-aws
   summary: Presented with Carahsoft/AWS on cloud-based collaboration and analytics.
@@ -557,6 +530,7 @@
     - data
     - cloud
     - speaking
+    - authored
 - title: CloudHesive Acquires Eplexity
   url: https://www.prweb.com/releases/cloudhesive-an-amazon-web-services-aws-premier-partner-acquires-eplexity-819202941.html
   summary: Acquired fellow AWS Premier Partner Eplexity, with additional investment from Strattam Capital.
@@ -574,6 +548,7 @@
     - government
     - public-sector
     - speaking
+    - authored
 - title: Accelerating Business and Research Through AI in the CMMC Domain
   url: https://cmmcday.org/session/accelerating-business-and-research-through-automation-and-artificial-intelligence-in-the-cmmc-domain-e02a/
   summary: Presented at CMMC Day on automation and AI in the CMMC domain.
@@ -584,6 +559,7 @@
     - ai
     - security
     - speaking
+    - authored
 - title: AWS End User Computing Workshop (Atlanta)
   url: https://awsendusercomputingworkshopatl.splashthat.com/
   summary: Led AWS End User Computing workshop.
@@ -593,6 +569,7 @@
     - end-user-computing
     - workshop
     - speaking
+    - authored
 - title: ConnectPath CX — Avaya Replacement Platform
   url: https://www.prweb.com/releases/connectpath-cx-is-the-go-to-cloud-contact-center-as-a-service-platform-ccaas-to-replace-aging-avaya-systems-840156434.html
   summary: Announced ConnectPath CX as the go-to CCaaS platform to replace aging Avaya systems via Amazon Connect.
@@ -612,16 +589,7 @@
     - zero-trust
     - education
     - speaking
-- title: Supporting your CMMC Initiatives with Sumo Logic
-  url: https://illuminate2022.sumologicevents.com/sessions/on_demand
-  summary: Presented at Sumo Logic Illuminate on CMMC compliance.
-  date: '2022-09-13'
-  tags:
-    - cmmc
-    - compliance
-    - security
-    - monitoring
-    - speaking
+    - authored
 - title: CloudHesive Named to 2022 Inc. 5000 (Fourth Consecutive Year)
   url: https://www.prweb.com/releases/cloudhesive-named-to-the-2022-inc-5000-annual-list-of-fastest-growing-private-companies-899555772.html
   summary: 'Ranked #1740 on the 2022 Inc. 5000 list, marking the fourth consecutive appearance.'
@@ -632,7 +600,7 @@
     - inc-5000
     - press
 - title: Leveraging New Cloud Management Strategies to Drive MSP Profit Margins
-  url: https://cloudcheckr.com/webinar/leveraging-new-cloud-management-strategies-to-drive-msp-profit-margins-2/
+  url: https://web.archive.org/web/20230607192343/https://cloudcheckr.com/webinar/leveraging-new-cloud-management-strategies-to-drive-msp-profit-margins-2/
   summary: Roundtable participant with CloudCheckr on cloud management strategies.
   date: '2022-06-09'
   tags:
@@ -640,6 +608,7 @@
     - managed-services
     - finops
     - speaking
+    - authored
 - title: 'AWS Summit Atlanta 2022 — DEV301: Serverless Data and Analytics'
   url: https://aws.amazon.com/events/summits/atlanta/agenda?amer-summit-card.q=dev301
   summary: Presented on serverless data and analytics at AWS Summit Atlanta.
@@ -651,6 +620,7 @@
     - analytics
     - speaking
     - conference
+    - authored
 - title: CloudHesive Acquires Dextr Cloud
   url: https://www.prweb.com/releases/cloudhesive-acquires-dextr-cloud-the-industry-s-most-powerful-customer-service-and-performance-dashboard-860281582.html
   summary: CloudHesive acquired Dextr Cloud, adding the industry's most powerful customer service and performance dashboard to its portfolio.
@@ -670,6 +640,7 @@
     - lambda
     - speaking
     - conference
+    - authored
 - title: CloudHesive Achieves AWS Service Ready Designation for Amazon Connect
   url: https://www.prweb.com/releases/cloudhesive-achieves-aws-service-ready-designation-for-amazon-connect-872960634.html
   summary: Achieved AWS Service Ready Designation for Amazon Connect, verifying best practices and production customer success.
@@ -690,6 +661,7 @@
     - nist
     - cloud
     - speaking
+    - authored
 - title: CloudHesive Closes Growth Funding Round Led by Strattam Capital
   url: https://www.prweb.com/releases/cloudhesive-closes-growth-funding-round-led-by-strattam-capital-820667613.html
   summary: Announced the closing of a growth financing round led by Strattam Capital.
@@ -737,7 +709,7 @@
     - partner
     - press
 - title: Build and Manage a Highly Secure Cloud Environment on AWS
-  url: https://www.brighttalk.com/webcast/15451/362133/build-and-manage-a-highly-secure-cloud-environment-on-aws-and-azure
+  url: https://cdn.ronin48.io/slides-pdf/cloudhesive-buildandmanageahighlysecurecloudenvironmentonawsandazure-191216213405.pdf
   summary: Webinar with CloudCheckr on building secure cloud environments.
   date: '2019-08-01'
   tags:
@@ -745,6 +717,7 @@
     - security
     - cloud
     - speaking
+    - authored
 - title: Customer Testimonial — Datadog
   url: https://www.datadoghq.com/customers/
   summary: Featured customer testimonial on Datadog's website.
@@ -799,6 +772,7 @@
     - scaling
     - speaking
     - conference
+    - authored
 - title: WIN324 — Design, Deploy, and Optimize Microsoft SQL Server on AWS
   url: https://www.slideshare.net/AmazonWebServices/design-deploy-and-optimize-microsoft-sql-server-on-aws-win324r1-aws-reinvent-2018
   summary: Quoted in AWS Re:Invent 2018 presentation.
@@ -810,13 +784,14 @@
     - database
     - conference
 - title: Winning Governance Strategies for the Technology Disruptions of our Time
-  url: http://isacasfl.org/publications/
+  url: https://cdn.ronin48.io/slides-pdf/winninggovernancestrategiesforthetechnologydisruptionsofourtime-191216214635.pdf
   summary: Presented at ISACA South Florida Chapter.
   date: '2018-06-22'
   tags:
     - governance
     - compliance
     - speaking
+    - authored
 - title: CloudHesive Named Top 100 Public Cloud MSP for 2018
   url: https://www.prweb.com/releases/cloudhesive-is-thrilled-to-be-named-a-top-100-public-cloud-msp-for-2018-876000467.html
   summary: Named a Top 100 Public Cloud MSP for 2018.
@@ -842,6 +817,7 @@
     - government
     - public-sector
     - speaking
+    - authored
 - title: Various Blog Posts — CloudHesive Blog
   url: https://cloudhesive.com/author/patrick-hannahcloudhesive-com/
   summary: Multiple blog posts published on the CloudHesive blog.
@@ -850,6 +826,7 @@
     - writing
     - cloud
     - aws
+    - authored
 - title: CloudBees Launches New DevOps Managed Services Program
   url: https://www.cloudbees.com/press/cloudbees-launches-new-devops-managed-services-program-delivered-premium-managed-service
   summary: Quoted in CloudBees press release on DevOps managed services.
@@ -887,10 +864,11 @@
     - reinvent
     - speaking
     - conference
+    - authored
 - title: Amazon Redshift Review Reveals Quirks, Frustrations
   url: https://web.archive.org/web/20160930013337/http://searchaws.techtarget.com:80/tip/Amazon-Redshift-review-reveals-quirks-frustrations
   summary: Quoted in Tech Target article on Amazon Redshift.
-  date: '2016-09-01'
+  date: '2016-09-28'
   datePrecision: month
   tags:
     - aws
@@ -1007,6 +985,7 @@
     - media-streaming
     - conference
     - south-florida
+    - authored
 - title: CloudHesive's Comprehensive Security Approach with Trend Micro (AWS Partner Success)
   url: https://aws.amazon.com/partners/success/cloudhesive-trend-micro/
   summary: AWS Partner Success video on how CloudHesive uses Trend Micro Cloud Conformity and Vision One with Amazon GuardDuty for 24/7 security monitoring of customer workloads.
@@ -1037,6 +1016,7 @@
     - best-practices
     - webinar
     - thales
+    - authored
 - title: CloudBees Launches New DevOps Managed Services Program — DEVOPSdigest
   url: http://www.devopsdigest.com/cloudbees-launches-new-devops-managed-services-program
   summary: News coverage of CloudBees' launch of a new DevOps managed services program.
@@ -1148,7 +1128,7 @@
     - aws-partner-network
 - title: Contributors — Migrating Magento / Adobe Commerce to AWS (Whitepaper)
   url: https://web.archive.org/web/20240307013123/https://docs.aws.amazon.com/whitepapers/latest/migrating-magento-open-source-adobe-commerce-to-aws/contributors.html
-  summary: Credits page for the AWS whitepaper on migrating Magento to AWS, listing CloudHesive as contributing author.
+  summary: Credits page for the 2023 revision of the AWS whitepaper on migrating Magento / Adobe Commerce to AWS, naming Patrick Hannah (CTO, CloudHesive) as a contributor.
   date: '2023-07-19'
   tags:
     - whitepaper
@@ -1157,6 +1137,7 @@
     - magento
     - adobe-commerce
     - cloudhesive
+    - authored
 - title: Doubling Down on Cloud Security (GovLoop)
   url: https://www.govloop.com/doubling-cloud-security/
   summary: GovLoop article on strategies for strengthening cloud security posture.
@@ -1166,6 +1147,7 @@
     - government
     - cloud-adoption
     - public-sector
+    - authored
 - title: How the City of Atlanta Transformed Its Customer Service with Amazon Connect
   url: https://aws.amazon.com/blogs/publicsector/how-the-city-of-atlanta-transformed-its-department-of-customer-service-with-amazon-connect/
   summary: Atlanta's 311 contact center modernized with Amazon Connect and ConnectPath, cutting after-call work by 50%.
@@ -1223,22 +1205,24 @@
     - product-page
 - title: 'Know Before You Go: AWS Partner''s Guide to re:Invent 2022'
   url: https://aws.amazon.com/blogs/apn/know-before-you-go-an-aws-partners-guide-to-reinvent-2022/
-  summary: Pre-conference preparation guide for AWS Partners attending re:Invent 2022.
+  summary: Pre-conference guide for AWS Partners attending re:Invent 2022. Patrick wrote its Partner Senior Executive Guide.
   date: '2022-11-15'
   tags:
     - aws-reinvent
     - conference
     - aws-partner-network
     - events
+    - authored
 - title: 'Know Before You Go: AWS Partner''s Guide to re:Invent 2023'
   url: https://aws.amazon.com/blogs/apn/know-before-you-go-an-aws-partners-guide-to-reinvent-2023/
-  summary: Pre-conference preparation guide for AWS Partners attending re:Invent 2023.
+  summary: Pre-conference guide for AWS Partners attending re:Invent 2023. Patrick wrote its Partner Senior Executive Guide.
   date: '2023-11-16'
   tags:
     - aws-reinvent
     - conference
     - aws-partner-network
     - events
+    - authored
 - title: New APN Programs Available for AWS for Windows Partners
   url: https://aws.amazon.com/blogs/apn/new-apn-programs-available-for-aws-for-windows-partners/
   summary: Announces new APN program offerings for AWS partners specializing in Windows workloads.
@@ -1410,6 +1394,7 @@
     - south-florida
     - architecture
     - events
+    - authored
 - title: Why Next-Generation MSPs Need Next-Generation Monitoring
   url: https://aws.amazon.com/blogs/apn/why-next-generation-msps-need-next-generation-monitoring/
   summary: APN blog on why modern MSPs need advanced monitoring tools.

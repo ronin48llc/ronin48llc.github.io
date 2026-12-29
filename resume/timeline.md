@@ -145,9 +145,9 @@ permalink: /timeline
   // Memberships
   {% for item in site.data.memberships %}
   {% if item.category == "Memberships" or item.category == "Volunteering" %}
-  items.push({ title: {{ item.title | jsonify }}, type: "membership", start: {{ item.start | jsonify }}, end: {{ item.end | default: nil | jsonify }}, tags: {{ item.tags | jsonify }} });
+  items.push({ title: {{ item.title | jsonify }}, type: "membership", start: {% if item.datePrecision == 'year' %}{{ item.start | slice: 0, 4 | jsonify }}{% else %}{{ item.start | jsonify }}{% endif %}, end: {{ item.end | default: nil | jsonify }}, tags: {{ item.tags | jsonify }} });
   {% elsif item.category == "Former Roles" %}
-  items.push({ title: {{ item.title | jsonify }}, type: "membership", start: {{ item.start | jsonify }}, end: {{ item.end | default: "event" | jsonify }}, tags: {{ item.tags | jsonify }} });
+  items.push({ title: {{ item.title | jsonify }}, type: "membership", start: {% if item.datePrecision == 'year' %}{{ item.start | slice: 0, 4 | jsonify }}{% else %}{{ item.start | jsonify }}{% endif %}, end: {{ item.end | default: "event" | jsonify }}, tags: {{ item.tags | jsonify }} });
   {% endif %}
   {% endfor %}
 
